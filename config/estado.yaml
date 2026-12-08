@@ -1,0 +1,225 @@
+versao: 1
+uf: SE
+nome: Sergipe
+curto: Sergipe
+artigo: ''
+regiao_id: estado_se
+marca: PREVISÃO SE
+marca_falada: Previsão Sergipe
+handle: previsaose
+slogan: O tempo de Sergipe, do litoral ao Sertão.
+repo: pabloramoa-dev/previsao-se
+fuso_utc: -3
+timezone: America/Maceio
+recorte:
+  lat_min: -11.65
+  lat_max: -9.45
+  lon_min: -38.3
+  lon_max: -36.25
+litoral: true
+cenario: litoral
+ticker: SE
+titulos:
+  antes_de_sair: SERGIPE ANTES DE SAIR
+  amanha_no_estado: AMANHÃ EM SERGIPE
+apresentadores:
+  bira:
+    cargo: TEMPO EM SERGIPE
+  bia:
+    cargo: O TEMPO DE AMANHÃ · SE
+hashtags:
+  padrao: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  antes_de_sair: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  chove_onde: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  fim_de_semana: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  vai_dar_praia: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  vai_ao_jogo: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  amanha_no_estado: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+legenda:
+  abrangencia: em Sergipe
+  unidade: cidade
+formatos_desligados:
+- vai_ao_jogo
+regioes:
+- rotulo: Grande Aracaju e Litoral Norte
+  ids: &id001
+  - aracaju
+  - barra_dos_coqueiros
+  - capela
+  - carmopolis
+  - cumbe
+  - divina_pastora
+  - general_maynard
+  - itaporanga_d_ajuda
+  - japaratuba
+  - laranjeiras
+  - maruim
+  - nossa_senhora_das_dores
+  - nossa_senhora_do_socorro
+  - pirambu
+  - riachuelo
+  - rosario_do_catete
+  - santa_rosa_de_lima
+  - santo_amaro_das_brotas
+  - siriri
+  - sao_cristovao
+  zonas:
+  - z_grande_aracaju_e_litoral_norte
+- rotulo: Litoral Sul
+  ids: &id002
+  - estancia
+  - araua
+  - boquim
+  - cristinapolis
+  - indiaroba
+  - itabaianinha
+  - pedrinhas
+  - santa_luzia_do_itanhy
+  - tomar_do_geru
+  - umbauba
+  zonas:
+  - z_litoral_sul
+- rotulo: Baixo São Francisco
+  ids: &id003
+  - propria
+  - amparo_do_sao_francisco
+  - aquidaba
+  - brejo_grande
+  - canhoba
+  - cedro_de_sao_joao
+  - ilha_das_flores
+  - japoata
+  - malhada_dos_bois
+  - muribeca
+  - neopolis
+  - nossa_senhora_de_lourdes
+  - pacatuba
+  - santana_do_sao_francisco
+  - sao_francisco
+  - telha
+  zonas:
+  - z_baixo_sao_francisco
+- rotulo: Agreste Central
+  ids: &id004
+  - itabaiana
+  - areia_branca
+  - campo_do_brito
+  - carira
+  - frei_paulo
+  - macambira
+  - malhador
+  - moita_bonita
+  - nossa_senhora_aparecida
+  - pedra_mole
+  - pinhao
+  - ribeiropolis
+  - sao_domingos
+  - sao_miguel_do_aleixo
+  zonas:
+  - z_agreste_central
+- rotulo: Centro-Sul
+  ids: &id005
+  - lagarto
+  - poco_verde
+  - riachao_do_dantas
+  - salgado
+  - simao_dias
+  - tobias_barreto
+  zonas:
+  - z_centro_sul
+- rotulo: Alto Sertão
+  ids: &id006
+  - nossa_senhora_da_gloria
+  - caninde_de_sao_francisco
+  - feira_nova
+  - gararu
+  - graccho_cardoso
+  - itabi
+  - monte_alegre_de_sergipe
+  - porto_da_folha
+  - poco_redondo
+  zonas:
+  - z_alto_sertao
+falado: {}
+preposicoes:
+  na: []
+  'no':
+  - Litoral Sul
+  - Baixo São Francisco
+  - Agreste Central
+  - Centro-Sul
+  - Alto Sertão
+  nas: []
+  nos: []
+destaques_semana: []
+rotacao_territorial: true
+territorios:
+- nome: Grande Aracaju e Litoral Norte
+  ids: *id001
+  atencao_editorial: Chuva na faixa costeira e na Zona da Mata, alagamentos urbanos,
+    ventos e ressaca.
+  regioes_imediatas:
+  - 280001
+- nome: Litoral Sul
+  ids: *id002
+  atencao_editorial: Chuva na costa e nos estuários, ressaca e rajadas.
+  regioes_imediatas:
+  - 280002
+- nome: Baixo São Francisco
+  ids: *id003
+  atencao_editorial: Cheias fluviais, enxurradas e vento na foz.
+  regioes_imediatas:
+  - 280003
+- nome: Agreste Central
+  ids: *id004
+  atencao_editorial: Calor, pancadas e nevoeiro nas áreas serranas.
+  regioes_imediatas:
+  - 280004
+- nome: Centro-Sul
+  ids: *id005
+  atencao_editorial: Contraste entre áreas úmidas e semiáridas, enxurradas e períodos
+    secos.
+  regioes_imediatas:
+  - 280005
+- nome: Alto Sertão
+  ids: *id006
+  atencao_editorial: Calor, baixa umidade, estiagem e chuva irregular.
+  regioes_imediatas:
+  - 280006
+regioes_editoriais:
+- nome: Grande Aracaju e Litoral Norte
+  territorios:
+  - Grande Aracaju e Litoral Norte
+- nome: Litoral Sul
+  territorios:
+  - Litoral Sul
+- nome: Baixo São Francisco
+  territorios:
+  - Baixo São Francisco
+- nome: Agreste Central
+  territorios:
+  - Agreste Central
+- nome: Centro-Sul
+  territorios:
+  - Centro-Sul
+- nome: Alto Sertão
+  territorios:
+  - Alto Sertão
+quadro_por_turno:
+  manha:
+  - Grande Aracaju e Litoral Norte
+  - Litoral Sul
+  - Baixo São Francisco
+  - Agreste Central
+  - Centro-Sul
+  - Alto Sertão
+  noite:
+  - Grande Aracaju e Litoral Norte
+  - Litoral Sul
+  - Baixo São Francisco
+  - Agreste Central
+  - Centro-Sul
+  - Alto Sertão
+rodizio_persistente: true
+destaques: {}
+duracao_max_s: 60

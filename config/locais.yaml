@@ -1,0 +1,1402 @@
+meta:
+  version: 1
+  region: estado_se
+  timezone: America/Maceio
+  source_note: 'Regiões e códigos IBGE. Coordenadas das sedes: kelvins/municipios-brasileiros
+    (MIT).'
+municipalities:
+  aracaju:
+    name: Aracaju
+    uf: SE
+  barra_dos_coqueiros:
+    name: Barra dos Coqueiros
+    uf: SE
+  capela:
+    name: Capela
+    uf: SE
+  carmopolis:
+    name: Carmópolis
+    uf: SE
+  cumbe:
+    name: Cumbe
+    uf: SE
+  divina_pastora:
+    name: Divina Pastora
+    uf: SE
+  general_maynard:
+    name: General Maynard
+    uf: SE
+  itaporanga_d_ajuda:
+    name: Itaporanga d'Ajuda
+    uf: SE
+  japaratuba:
+    name: Japaratuba
+    uf: SE
+  laranjeiras:
+    name: Laranjeiras
+    uf: SE
+  maruim:
+    name: Maruim
+    uf: SE
+  nossa_senhora_das_dores:
+    name: Nossa Senhora das Dores
+    uf: SE
+  nossa_senhora_do_socorro:
+    name: Nossa Senhora do Socorro
+    uf: SE
+  pirambu:
+    name: Pirambu
+    uf: SE
+  riachuelo:
+    name: Riachuelo
+    uf: SE
+  rosario_do_catete:
+    name: Rosário do Catete
+    uf: SE
+  santa_rosa_de_lima:
+    name: Santa Rosa de Lima
+    uf: SE
+  santo_amaro_das_brotas:
+    name: Santo Amaro das Brotas
+    uf: SE
+  siriri:
+    name: Siriri
+    uf: SE
+  sao_cristovao:
+    name: São Cristóvão
+    uf: SE
+  estancia:
+    name: Estância
+    uf: SE
+  araua:
+    name: Arauá
+    uf: SE
+  boquim:
+    name: Boquim
+    uf: SE
+  cristinapolis:
+    name: Cristinápolis
+    uf: SE
+  indiaroba:
+    name: Indiaroba
+    uf: SE
+  itabaianinha:
+    name: Itabaianinha
+    uf: SE
+  pedrinhas:
+    name: Pedrinhas
+    uf: SE
+  santa_luzia_do_itanhy:
+    name: Santa Luzia do Itanhy
+    uf: SE
+  tomar_do_geru:
+    name: Tomar do Geru
+    uf: SE
+  umbauba:
+    name: Umbaúba
+    uf: SE
+  propria:
+    name: Propriá
+    uf: SE
+  amparo_do_sao_francisco:
+    name: Amparo do São Francisco
+    uf: SE
+  aquidaba:
+    name: Aquidabã
+    uf: SE
+  brejo_grande:
+    name: Brejo Grande
+    uf: SE
+  canhoba:
+    name: Canhoba
+    uf: SE
+  cedro_de_sao_joao:
+    name: Cedro de São João
+    uf: SE
+  ilha_das_flores:
+    name: Ilha das Flores
+    uf: SE
+  japoata:
+    name: Japoatã
+    uf: SE
+  malhada_dos_bois:
+    name: Malhada dos Bois
+    uf: SE
+  muribeca:
+    name: Muribeca
+    uf: SE
+  neopolis:
+    name: Neópolis
+    uf: SE
+  nossa_senhora_de_lourdes:
+    name: Nossa Senhora de Lourdes
+    uf: SE
+  pacatuba:
+    name: Pacatuba
+    uf: SE
+  santana_do_sao_francisco:
+    name: Santana do São Francisco
+    uf: SE
+  sao_francisco:
+    name: São Francisco
+    uf: SE
+  telha:
+    name: Telha
+    uf: SE
+  itabaiana:
+    name: Itabaiana
+    uf: SE
+  areia_branca:
+    name: Areia Branca
+    uf: SE
+  campo_do_brito:
+    name: Campo do Brito
+    uf: SE
+  carira:
+    name: Carira
+    uf: SE
+  frei_paulo:
+    name: Frei Paulo
+    uf: SE
+  macambira:
+    name: Macambira
+    uf: SE
+  malhador:
+    name: Malhador
+    uf: SE
+  moita_bonita:
+    name: Moita Bonita
+    uf: SE
+  nossa_senhora_aparecida:
+    name: Nossa Senhora Aparecida
+    uf: SE
+  pedra_mole:
+    name: Pedra Mole
+    uf: SE
+  pinhao:
+    name: Pinhão
+    uf: SE
+  ribeiropolis:
+    name: Ribeirópolis
+    uf: SE
+  sao_domingos:
+    name: São Domingos
+    uf: SE
+  sao_miguel_do_aleixo:
+    name: São Miguel do Aleixo
+    uf: SE
+  lagarto:
+    name: Lagarto
+    uf: SE
+  poco_verde:
+    name: Poço Verde
+    uf: SE
+  riachao_do_dantas:
+    name: Riachão do Dantas
+    uf: SE
+  salgado:
+    name: Salgado
+    uf: SE
+  simao_dias:
+    name: Simão Dias
+    uf: SE
+  tobias_barreto:
+    name: Tobias Barreto
+    uf: SE
+  nossa_senhora_da_gloria:
+    name: Nossa Senhora da Glória
+    uf: SE
+  caninde_de_sao_francisco:
+    name: Canindé de São Francisco
+    uf: SE
+  feira_nova:
+    name: Feira Nova
+    uf: SE
+  gararu:
+    name: Gararu
+    uf: SE
+  graccho_cardoso:
+    name: Graccho Cardoso
+    uf: SE
+  itabi:
+    name: Itabi
+    uf: SE
+  monte_alegre_de_sergipe:
+    name: Monte Alegre de Sergipe
+    uf: SE
+  porto_da_folha:
+    name: Porto da Folha
+    uf: SE
+  poco_redondo:
+    name: Poço Redondo
+    uf: SE
+zones:
+  z_grande_aracaju_e_litoral_norte:
+    name: Grande Aracaju e Litoral Norte
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_litoral_sul:
+    name: Litoral Sul
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_baixo_sao_francisco:
+    name: Baixo São Francisco
+    municipality: null
+    coastal: true
+    decisions:
+    - chuva
+    - deslocamento
+  z_agreste_central:
+    name: Agreste Central
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_centro_sul:
+    name: Centro-Sul
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+  z_alto_sertao:
+    name: Alto Sertão
+    municipality: null
+    coastal: false
+    decisions:
+    - chuva
+    - deslocamento
+locations:
+- id: aracaju
+  name: Aracaju
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: aracaju
+  type: city
+  latitude: -10.9091
+  longitude: -37.0677
+  aliases:
+  - Aracaju
+  - aracaju
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2800308
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: barra_dos_coqueiros
+  name: Barra dos Coqueiros
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: barra_dos_coqueiros
+  type: city
+  latitude: -10.8996
+  longitude: -37.0323
+  aliases:
+  - Barra dos Coqueiros
+  - barra dos coqueiros
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800605
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: capela
+  name: Capela
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: capela
+  type: city
+  latitude: -10.5069
+  longitude: -37.0628
+  aliases:
+  - Capela
+  - capela
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801306
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: carmopolis
+  name: Carmópolis
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: carmopolis
+  type: city
+  latitude: -10.6449
+  longitude: -36.9887
+  aliases:
+  - Carmópolis
+  - carmopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801504
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: cumbe
+  name: Cumbe
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: cumbe
+  type: city
+  latitude: -10.352
+  longitude: -37.1846
+  aliases:
+  - Cumbe
+  - cumbe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801900
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: divina_pastora
+  name: Divina Pastora
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: divina_pastora
+  type: city
+  latitude: -10.6782
+  longitude: -37.1506
+  aliases:
+  - Divina Pastora
+  - divina pastora
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802007
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: general_maynard
+  name: General Maynard
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: general_maynard
+  type: city
+  latitude: -10.6835
+  longitude: -36.9838
+  aliases:
+  - General Maynard
+  - general maynard
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802502
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: itaporanga_d_ajuda
+  name: Itaporanga d'Ajuda
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: itaporanga_d_ajuda
+  type: city
+  latitude: -10.99
+  longitude: -37.3078
+  aliases:
+  - Itaporanga d'Ajuda
+  - itaporanga d ajuda
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803203
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: japaratuba
+  name: Japaratuba
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: japaratuba
+  type: city
+  latitude: -10.5849
+  longitude: -36.9418
+  aliases:
+  - Japaratuba
+  - japaratuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803302
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: laranjeiras
+  name: Laranjeiras
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: laranjeiras
+  type: city
+  latitude: -10.7981
+  longitude: -37.1731
+  aliases:
+  - Laranjeiras
+  - laranjeiras
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803609
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: maruim
+  name: Maruim
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: maruim
+  type: city
+  latitude: -10.7308
+  longitude: -37.0856
+  aliases:
+  - Maruim
+  - maruim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804003
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: nossa_senhora_das_dores
+  name: Nossa Senhora das Dores
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: nossa_senhora_das_dores
+  type: city
+  latitude: -10.4854
+  longitude: -37.1963
+  aliases:
+  - Nossa Senhora das Dores
+  - nossa senhora das dores
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804607
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: nossa_senhora_do_socorro
+  name: Nossa Senhora do Socorro
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: nossa_senhora_do_socorro
+  type: city
+  latitude: -10.8468
+  longitude: -37.1231
+  aliases:
+  - Nossa Senhora do Socorro
+  - nossa senhora do socorro
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804805
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: pirambu
+  name: Pirambu
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: pirambu
+  type: city
+  latitude: -10.7215
+  longitude: -36.8544
+  aliases:
+  - Pirambu
+  - pirambu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805307
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: riachuelo
+  name: Riachuelo
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: riachuelo
+  type: city
+  latitude: -10.735
+  longitude: -37.1966
+  aliases:
+  - Riachuelo
+  - riachuelo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805901
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: rosario_do_catete
+  name: Rosário do Catete
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: rosario_do_catete
+  type: city
+  latitude: -10.6904
+  longitude: -37.0357
+  aliases:
+  - Rosário do Catete
+  - rosario do catete
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806107
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: santa_rosa_de_lima
+  name: Santa Rosa de Lima
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: santa_rosa_de_lima
+  type: city
+  latitude: -10.6434
+  longitude: -37.1931
+  aliases:
+  - Santa Rosa de Lima
+  - santa rosa de lima
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806503
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: santo_amaro_das_brotas
+  name: Santo Amaro das Brotas
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: santo_amaro_das_brotas
+  type: city
+  latitude: -10.7892
+  longitude: -37.0564
+  aliases:
+  - Santo Amaro das Brotas
+  - santo amaro das brotas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806602
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: siriri
+  name: Siriri
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: siriri
+  type: city
+  latitude: -10.5965
+  longitude: -37.1131
+  aliases:
+  - Siriri
+  - siriri
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807204
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: sao_cristovao
+  name: São Cristóvão
+  zone: z_grande_aracaju_e_litoral_norte
+  municipality: sao_cristovao
+  type: city
+  latitude: -11.0084
+  longitude: -37.2044
+  aliases:
+  - São Cristóvão
+  - sao cristovao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806701
+  regiao_imediata: 280001
+  regiao_intermediaria: 2801
+- id: estancia
+  name: Estância
+  zone: z_litoral_sul
+  municipality: estancia
+  type: city
+  latitude: -11.2659
+  longitude: -37.4484
+  aliases:
+  - Estância
+  - estancia
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2802106
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: araua
+  name: Arauá
+  zone: z_litoral_sul
+  municipality: araua
+  type: city
+  latitude: -11.2614
+  longitude: -37.6201
+  aliases:
+  - Arauá
+  - araua
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800407
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: boquim
+  name: Boquim
+  zone: z_litoral_sul
+  municipality: boquim
+  type: city
+  latitude: -11.1397
+  longitude: -37.6195
+  aliases:
+  - Boquim
+  - boquim
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800670
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: cristinapolis
+  name: Cristinápolis
+  zone: z_litoral_sul
+  municipality: cristinapolis
+  type: city
+  latitude: -11.4668
+  longitude: -37.7585
+  aliases:
+  - Cristinápolis
+  - cristinapolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801702
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: indiaroba
+  name: Indiaroba
+  zone: z_litoral_sul
+  municipality: indiaroba
+  type: city
+  latitude: -11.5157
+  longitude: -37.515
+  aliases:
+  - Indiaroba
+  - indiaroba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802809
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: itabaianinha
+  name: Itabaianinha
+  zone: z_litoral_sul
+  municipality: itabaianinha
+  type: city
+  latitude: -11.2693
+  longitude: -37.7875
+  aliases:
+  - Itabaianinha
+  - itabaianinha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803005
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: pedrinhas
+  name: Pedrinhas
+  zone: z_litoral_sul
+  municipality: pedrinhas
+  type: city
+  latitude: -11.1902
+  longitude: -37.6775
+  aliases:
+  - Pedrinhas
+  - pedrinhas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805109
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: santa_luzia_do_itanhy
+  name: Santa Luzia do Itanhy
+  zone: z_litoral_sul
+  municipality: santa_luzia_do_itanhy
+  type: city
+  latitude: -11.3536
+  longitude: -37.4586
+  aliases:
+  - Santa Luzia do Itanhy
+  - santa luzia do itanhy
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806305
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: tomar_do_geru
+  name: Tomar do Geru
+  zone: z_litoral_sul
+  municipality: tomar_do_geru
+  type: city
+  latitude: -11.3694
+  longitude: -37.8433
+  aliases:
+  - Tomar do Geru
+  - tomar do geru
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807501
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: umbauba
+  name: Umbaúba
+  zone: z_litoral_sul
+  municipality: umbauba
+  type: city
+  latitude: -11.3809
+  longitude: -37.6623
+  aliases:
+  - Umbaúba
+  - umbauba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807600
+  regiao_imediata: 280002
+  regiao_intermediaria: 2801
+- id: propria
+  name: Propriá
+  zone: z_baixo_sao_francisco
+  municipality: propria
+  type: city
+  latitude: -10.2138
+  longitude: -36.8442
+  aliases:
+  - Propriá
+  - propria
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2805703
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: amparo_do_sao_francisco
+  name: Amparo do São Francisco
+  zone: z_baixo_sao_francisco
+  municipality: amparo_do_sao_francisco
+  type: city
+  latitude: -10.1348
+  longitude: -36.935
+  aliases:
+  - Amparo do São Francisco
+  - amparo do sao francisco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800100
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: aquidaba
+  name: Aquidabã
+  zone: z_baixo_sao_francisco
+  municipality: aquidaba
+  type: city
+  latitude: -10.278
+  longitude: -37.0148
+  aliases:
+  - Aquidabã
+  - aquidaba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800209
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: brejo_grande
+  name: Brejo Grande
+  zone: z_baixo_sao_francisco
+  municipality: brejo_grande
+  type: city
+  latitude: -10.4297
+  longitude: -36.4611
+  aliases:
+  - Brejo Grande
+  - brejo grande
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800704
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: canhoba
+  name: Canhoba
+  zone: z_baixo_sao_francisco
+  municipality: canhoba
+  type: city
+  latitude: -10.1365
+  longitude: -36.9806
+  aliases:
+  - Canhoba
+  - canhoba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801108
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: cedro_de_sao_joao
+  name: Cedro de São João
+  zone: z_baixo_sao_francisco
+  municipality: cedro_de_sao_joao
+  type: city
+  latitude: -10.2534
+  longitude: -36.8856
+  aliases:
+  - Cedro de São João
+  - cedro de sao joao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801603
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: ilha_das_flores
+  name: Ilha das Flores
+  zone: z_baixo_sao_francisco
+  municipality: ilha_das_flores
+  type: city
+  latitude: -10.4425
+  longitude: -36.5479
+  aliases:
+  - Ilha das Flores
+  - ilha das flores
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802700
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: japoata
+  name: Japoatã
+  zone: z_baixo_sao_francisco
+  municipality: japoata
+  type: city
+  latitude: -10.3477
+  longitude: -36.8045
+  aliases:
+  - Japoatã
+  - japoata
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803401
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: malhada_dos_bois
+  name: Malhada dos Bois
+  zone: z_baixo_sao_francisco
+  municipality: malhada_dos_bois
+  type: city
+  latitude: -10.3418
+  longitude: -36.9252
+  aliases:
+  - Malhada dos Bois
+  - malhada dos bois
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803807
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: muribeca
+  name: Muribeca
+  zone: z_baixo_sao_francisco
+  municipality: muribeca
+  type: city
+  latitude: -10.4271
+  longitude: -36.9588
+  aliases:
+  - Muribeca
+  - muribeca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804300
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: neopolis
+  name: Neópolis
+  zone: z_baixo_sao_francisco
+  municipality: neopolis
+  type: city
+  latitude: -10.3215
+  longitude: -36.585
+  aliases:
+  - Neópolis
+  - neopolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804409
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: nossa_senhora_de_lourdes
+  name: Nossa Senhora de Lourdes
+  zone: z_baixo_sao_francisco
+  municipality: nossa_senhora_de_lourdes
+  type: city
+  latitude: -10.0772
+  longitude: -37.0615
+  aliases:
+  - Nossa Senhora de Lourdes
+  - nossa senhora de lourdes
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804706
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: pacatuba
+  name: Pacatuba
+  zone: z_baixo_sao_francisco
+  municipality: pacatuba
+  type: city
+  latitude: -10.4538
+  longitude: -36.6531
+  aliases:
+  - Pacatuba
+  - pacatuba
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804904
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: santana_do_sao_francisco
+  name: Santana do São Francisco
+  zone: z_baixo_sao_francisco
+  municipality: santana_do_sao_francisco
+  type: city
+  latitude: -10.2922
+  longitude: -36.6105
+  aliases:
+  - Santana do São Francisco
+  - santana do sao francisco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806404
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: sao_francisco
+  name: São Francisco
+  zone: z_baixo_sao_francisco
+  municipality: sao_francisco
+  type: city
+  latitude: -10.3442
+  longitude: -36.8869
+  aliases:
+  - São Francisco
+  - sao francisco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806909
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: telha
+  name: Telha
+  zone: z_baixo_sao_francisco
+  municipality: telha
+  type: city
+  latitude: -10.2064
+  longitude: -36.8818
+  aliases:
+  - Telha
+  - telha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807303
+  regiao_imediata: 280003
+  regiao_intermediaria: 2801
+- id: itabaiana
+  name: Itabaiana
+  zone: z_agreste_central
+  municipality: itabaiana
+  type: city
+  latitude: -10.6826
+  longitude: -37.4273
+  aliases:
+  - Itabaiana
+  - itabaiana
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2802908
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: areia_branca
+  name: Areia Branca
+  zone: z_agreste_central
+  municipality: areia_branca
+  type: city
+  latitude: -10.758
+  longitude: -37.3251
+  aliases:
+  - Areia Branca
+  - areia branca
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2800506
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: campo_do_brito
+  name: Campo do Brito
+  zone: z_agreste_central
+  municipality: campo_do_brito
+  type: city
+  latitude: -10.7392
+  longitude: -37.4954
+  aliases:
+  - Campo do Brito
+  - campo do brito
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801009
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: carira
+  name: Carira
+  zone: z_agreste_central
+  municipality: carira
+  type: city
+  latitude: -10.3524
+  longitude: -37.7002
+  aliases:
+  - Carira
+  - carira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801405
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: frei_paulo
+  name: Frei Paulo
+  zone: z_agreste_central
+  municipality: frei_paulo
+  type: city
+  latitude: -10.5513
+  longitude: -37.5279
+  aliases:
+  - Frei Paulo
+  - frei paulo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802304
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: macambira
+  name: Macambira
+  zone: z_agreste_central
+  municipality: macambira
+  type: city
+  latitude: -10.6619
+  longitude: -37.5413
+  aliases:
+  - Macambira
+  - macambira
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803708
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: malhador
+  name: Malhador
+  zone: z_agreste_central
+  municipality: malhador
+  type: city
+  latitude: -10.6649
+  longitude: -37.3004
+  aliases:
+  - Malhador
+  - malhador
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803906
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: moita_bonita
+  name: Moita Bonita
+  zone: z_agreste_central
+  municipality: moita_bonita
+  type: city
+  latitude: -10.5769
+  longitude: -37.3512
+  aliases:
+  - Moita Bonita
+  - moita bonita
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804102
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: nossa_senhora_aparecida
+  name: Nossa Senhora Aparecida
+  zone: z_agreste_central
+  municipality: nossa_senhora_aparecida
+  type: city
+  latitude: -10.3944
+  longitude: -37.4517
+  aliases:
+  - Nossa Senhora Aparecida
+  - nossa senhora aparecida
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804458
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: pedra_mole
+  name: Pedra Mole
+  zone: z_agreste_central
+  municipality: pedra_mole
+  type: city
+  latitude: -10.6134
+  longitude: -37.6922
+  aliases:
+  - Pedra Mole
+  - pedra mole
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805000
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: pinhao
+  name: Pinhão
+  zone: z_agreste_central
+  municipality: pinhao
+  type: city
+  latitude: -10.5677
+  longitude: -37.7242
+  aliases:
+  - Pinhão
+  - pinhao
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805208
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: ribeiropolis
+  name: Ribeirópolis
+  zone: z_agreste_central
+  municipality: ribeiropolis
+  type: city
+  latitude: -10.5357
+  longitude: -37.438
+  aliases:
+  - Ribeirópolis
+  - ribeiropolis
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806008
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: sao_domingos
+  name: São Domingos
+  zone: z_agreste_central
+  municipality: sao_domingos
+  type: city
+  latitude: -10.7916
+  longitude: -37.5685
+  aliases:
+  - São Domingos
+  - sao domingos
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806800
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: sao_miguel_do_aleixo
+  name: São Miguel do Aleixo
+  zone: z_agreste_central
+  municipality: sao_miguel_do_aleixo
+  type: city
+  latitude: -10.3847
+  longitude: -37.3836
+  aliases:
+  - São Miguel do Aleixo
+  - sao miguel do aleixo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807006
+  regiao_imediata: 280004
+  regiao_intermediaria: 2802
+- id: lagarto
+  name: Lagarto
+  zone: z_centro_sul
+  municipality: lagarto
+  type: city
+  latitude: -10.9136
+  longitude: -37.6689
+  aliases:
+  - Lagarto
+  - lagarto
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2803500
+  regiao_imediata: 280005
+  regiao_intermediaria: 2802
+- id: poco_verde
+  name: Poço Verde
+  zone: z_centro_sul
+  municipality: poco_verde
+  type: city
+  latitude: -10.7151
+  longitude: -38.1813
+  aliases:
+  - Poço Verde
+  - poco verde
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805505
+  regiao_imediata: 280005
+  regiao_intermediaria: 2802
+- id: riachao_do_dantas
+  name: Riachão do Dantas
+  zone: z_centro_sul
+  municipality: riachao_do_dantas
+  type: city
+  latitude: -11.0729
+  longitude: -37.731
+  aliases:
+  - Riachão do Dantas
+  - riachao do dantas
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805802
+  regiao_imediata: 280005
+  regiao_intermediaria: 2802
+- id: salgado
+  name: Salgado
+  zone: z_centro_sul
+  municipality: salgado
+  type: city
+  latitude: -11.0288
+  longitude: -37.4804
+  aliases:
+  - Salgado
+  - salgado
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2806206
+  regiao_imediata: 280005
+  regiao_intermediaria: 2802
+- id: simao_dias
+  name: Simão Dias
+  zone: z_centro_sul
+  municipality: simao_dias
+  type: city
+  latitude: -10.7387
+  longitude: -37.8097
+  aliases:
+  - Simão Dias
+  - simao dias
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807105
+  regiao_imediata: 280005
+  regiao_intermediaria: 2802
+- id: tobias_barreto
+  name: Tobias Barreto
+  zone: z_centro_sul
+  municipality: tobias_barreto
+  type: city
+  latitude: -11.1798
+  longitude: -37.9995
+  aliases:
+  - Tobias Barreto
+  - tobias barreto
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2807402
+  regiao_imediata: 280005
+  regiao_intermediaria: 2802
+- id: nossa_senhora_da_gloria
+  name: Nossa Senhora da Glória
+  zone: z_alto_sertao
+  municipality: nossa_senhora_da_gloria
+  type: city
+  latitude: -10.2158
+  longitude: -37.4211
+  aliases:
+  - Nossa Senhora da Glória
+  - nossa senhora da gloria
+  sample_tier: 1
+  spatial_fit: medio
+  ibge: 2804508
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: caninde_de_sao_francisco
+  name: Canindé de São Francisco
+  zone: z_alto_sertao
+  municipality: caninde_de_sao_francisco
+  type: city
+  latitude: -9.64882
+  longitude: -37.7923
+  aliases:
+  - Canindé de São Francisco
+  - caninde de sao francisco
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2801207
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: feira_nova
+  name: Feira Nova
+  zone: z_alto_sertao
+  municipality: feira_nova
+  type: city
+  latitude: -10.2616
+  longitude: -37.3147
+  aliases:
+  - Feira Nova
+  - feira nova
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802205
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: gararu
+  name: Gararu
+  zone: z_alto_sertao
+  municipality: gararu
+  type: city
+  latitude: -9.9722
+  longitude: -37.0869
+  aliases:
+  - Gararu
+  - gararu
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802403
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: graccho_cardoso
+  name: Graccho Cardoso
+  zone: z_alto_sertao
+  municipality: graccho_cardoso
+  type: city
+  latitude: -10.2252
+  longitude: -37.2006
+  aliases:
+  - Graccho Cardoso
+  - graccho cardoso
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2802601
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: itabi
+  name: Itabi
+  zone: z_alto_sertao
+  municipality: itabi
+  type: city
+  latitude: -10.1248
+  longitude: -37.1056
+  aliases:
+  - Itabi
+  - itabi
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2803104
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: monte_alegre_de_sergipe
+  name: Monte Alegre de Sergipe
+  zone: z_alto_sertao
+  municipality: monte_alegre_de_sergipe
+  type: city
+  latitude: -10.0256
+  longitude: -37.5616
+  aliases:
+  - Monte Alegre de Sergipe
+  - monte alegre de sergipe
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2804201
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: porto_da_folha
+  name: Porto da Folha
+  zone: z_alto_sertao
+  municipality: porto_da_folha
+  type: city
+  latitude: -9.91626
+  longitude: -37.2842
+  aliases:
+  - Porto da Folha
+  - porto da folha
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805604
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+- id: poco_redondo
+  name: Poço Redondo
+  zone: z_alto_sertao
+  municipality: poco_redondo
+  type: city
+  latitude: -9.80616
+  longitude: -37.6833
+  aliases:
+  - Poço Redondo
+  - poco redondo
+  sample_tier: 2
+  spatial_fit: medio
+  ibge: 2805406
+  regiao_imediata: 280006
+  regiao_intermediaria: 2802
+points_of_interest: {}
