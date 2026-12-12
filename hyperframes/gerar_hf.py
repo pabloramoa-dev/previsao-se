@@ -313,6 +313,10 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
         except Exception as _erro:
             print(f'[boletim_util] falhou ({_erro!r}); usando o roteiro antigo')
 
+    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
+        from destaques_se import narrate
+        batidas = narrate(batidas)
+
     # 1) voz -> linha do tempo real (com o mesmo corte editorial do Manim)
     segs = narrar(batidas, personagem, work)
     if not demo:
@@ -387,7 +391,15 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
     (BUILD / 'pacote.json').write_text(json.dumps(pacote, ensure_ascii=False, indent=1), encoding='utf-8')
     from compor import compor, sincronizar_marca
     sincronizar_marca()   # card "Seguir" e avatar sempre com a marca deste canal
-    (AQUI / 'index.html').write_text(compor(pacote), encoding='utf-8')
+    page = compor(pacote)
+    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
+        try:
+            from destaques_se import enrich
+            from src.previsao.editorial.boletim_util import _hoje_parcial
+            page = enrich(page, pacote, snap, _hoje_parcial(snap))
+        except Exception as exc:
+            print(f'[SE] Mantendo quadro original sem destaques adicionais: {exc!r}')
+    (AQUI / 'index.html').write_text(page, encoding='utf-8')
     print(f'index.html pronto — {dur:.1f}s, {len(cenas)} cenas: '
           f'{" > ".join(c["tipo"] for c in cenas)} | transições: {", ".join(trans)}')
     return pacote, batidas, segs, work
@@ -513,3 +525,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
