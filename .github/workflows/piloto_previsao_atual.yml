@@ -1,0 +1,114 @@
+name: Piloto Sergipe — previsão atualizada (sem publicar)
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/piloto_previsao_atual.yml'
+permissions:
+  contents: read
+jobs:
+  piloto:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      PREVISAO_SIMULACAO: '1'
+      PREVISAO_HORA_ALVO: '6'
+      PREVISAO_ESTILO: vox
+      PREVISAO_MOTOR: hyperframes
+      TZ: America/Maceio
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - name: Dependências
+        run: |
+          sudo apt-get update -q
+          sudo apt-get install -y -q ffmpeg espeak-ng libpango1.0-dev libcairo2-dev pkg-config
+          mkdir -p ~/.local/share/fonts/poppins
+          for f in Poppins-Bold.ttf Poppins-Regular.ttf; do
+            curl -fsSL --retry 3 -o ~/.local/share/fonts/poppins/$f https://raw.githubusercontent.com/google/fonts/main/ofl/poppins/$f
+          done
+          fc-cache -f
+          pip install -r requirements/test.txt -r requirements/characters.txt
+
+      - name: Preparar HyperFrames
+        uses: ./.github/actions/setup-hyperframes
+      - name: Isolamento e testes
+        run: |
+          python scripts/isolation_guard.py
+          python -m pytest -q
+
+      - name: Coletar a previsão atual
+        run: python -m scripts.collect_live output/snapshot.json
+
+      - name: Avaliar pautas e atualizar a fila
+        run: python -m scripts.editorial_scan output/snapshot.json --out data/editorial_queue.json
+
+      # Segunda camada da trava: aqui a fila já está atualizada pelo scan.
+      - name: Escolher a pauta do dia
+        id: pauta
+        run: |
+          python -m scripts.escolher_pauta \
+            --queue data/editorial_queue.json \
+            --out output/pauta.json \
+            --turno manha \
+            --exigir-pauta
+
+      - name: Registrar por que não houve Reel
+        if: steps.pauta.outputs.seguir != 'sim'
+        run: |
+          {
+            echo "### Sem Reel nesta execução"
+            echo "Motivo: \`${{ steps.pauta.outputs.motivo }}\`"
+            echo "Nada foi enviado à Meta."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      # --------------------------------------------------------------- Reel
+
+      - name: Render com a pauta escolhida
+        if: steps.pauta.outputs.seguir == 'sim'
+        run: |
+          # Estúdio HyperFrames (Reel inteiro em HTML). Reserva sem editar
+          # arquivo: variável PREVISAO_MOTOR=manim em Settings > Variables.
+          python hyperframes/gerar_hf.py \
+            --snapshot output/snapshot.json \
+            --personagem "${{ steps.pauta.outputs.personagem }}" \
+            --format "${{ steps.pauta.outputs.formato }}" \
+            --topico "${{ steps.pauta.outputs.topico }}" \
+            --out output/REEL.mp4
+
+      - name: Legenda da mesma pauta
+        if: steps.pauta.outputs.seguir == 'sim'
+        run: python -m scripts.build_caption output/snapshot.json output/LEGENDA.txt --pauta output/pauta.json
+
+      - name: QA
+        if: steps.pauta.outputs.seguir == 'sim'
+        run: python scripts/qa_video.py output/REEL.mp4
+
+      - name: Mostrar pauta, roteiro e legenda no resumo
+        if: steps.pauta.outputs.seguir == 'sim'
+        run: |
+          {
+            echo "## Pauta"
+            echo "- formato: \`${{ steps.pauta.outputs.formato }}\`"
+            echo "- tópico: \`${{ steps.pauta.outputs.topico }}\`"
+            echo "- apresentador: \`${{ steps.pauta.outputs.personagem }}\`"
+            echo "- dedupe_key: \`${{ steps.pauta.outputs.dedupe_key }}\`"
+            echo '## Legenda'
+            echo '```'
+            cat output/LEGENDA.txt 2>/dev/null || echo '(sem legenda)'
+            echo '```'
+            echo '## Roteiro falado'
+            echo '```'
+            cat output/work_*/roteiro.txt 2>/dev/null || echo '(sem roteiro)'
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/upload-artifact@v4
+        if: steps.pauta.outputs.seguir == 'sim'
+        with:
+          name: piloto-sergipe-${{ github.run_id }}
+          path: output/
+          retention-days: 3
+
