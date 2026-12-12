@@ -1,6 +1,6 @@
 """Pausa preventiva de 96 horas depois da conexão com o Instagram.
 
-Política interna da rede (não é exigência da Meta): depois que o @previsaose
+Política interna da rede (não é exigência da Meta): depois que o @previsaosergipe
 for conectado e a identidade confirmada pelo Health, nada é publicado por 96
 horas — nem Reel, Story, alerta, teste ou recuperação. Durante a pausa os
 vídeos são gerados e ficam só como artifacts do Actions; o que acumulou na

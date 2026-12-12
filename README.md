@@ -1,6 +1,6 @@
 # Previsão SE
 
-Pipeline meteorológico de Sergipe para @previsaose. Inclui os 75 municípios, as seis regiões geográficas imediatas e as duas intermediárias do IBGE. A previsão municipal usa as coordenadas das sedes do projeto kelvins/municipios-brasileiros (MIT). A malha municipal em assets/se vem da API oficial do IBGE.
+Pipeline meteorológico de Sergipe para @previsaosergipe. Inclui os 75 municípios, as seis regiões geográficas imediatas e as duas intermediárias do IBGE. A previsão municipal usa as coordenadas das sedes do projeto kelvins/municipios-brasileiros (MIT). A malha municipal em assets/se vem da API oficial do IBGE.
 
 | Horário local | Edição |
 | --- | --- |
@@ -14,7 +14,7 @@ O plantão gera Reel e tenta replicar em Story quando existe aviso oficial eleg�
 
 ## Ativação
 
-Valide o CI, a coleta e o plantão simulado. Configure IG_USER_ID e IG_ACCESS_TOKEN da conta profissional, defina EXPECTED_IG_USERNAME=previsaose e rode Token Health. Para publicação com o repositório privado, configure a entrega de mídia por URL acessível à Meta antes de definir AUTOMATION_ENABLED=true. O perfil e o serviço de atendimento a comentários são vinculados separadamente.
+Valide o CI, a coleta e o plantão simulado. Configure IG_USER_ID e IG_ACCESS_TOKEN da conta profissional, defina EXPECTED_IG_USERNAME=previsaosergipe e rode Token Health. Para publicação com o repositório privado, configure a entrega de mídia por URL acessível à Meta antes de definir AUTOMATION_ENABLED=true. O perfil e o serviço de atendimento a comentários são vinculados separadamente.
 
 ## Validação
 

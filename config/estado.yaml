@@ -6,7 +6,7 @@ artigo: ''
 regiao_id: estado_se
 marca: PREVISÃO SE
 marca_falada: Previsão Sergipe
-handle: previsaose
+handle: previsaosergipe
 slogan: O tempo de Sergipe, do litoral ao Sertão.
 repo: pabloramoa-dev/previsao-se
 fuso_utc: -3
@@ -28,13 +28,13 @@ apresentadores:
   bia:
     cargo: O TEMPO DE AMANHÃ · SE
 hashtags:
-  padrao: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
-  antes_de_sair: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
-  chove_onde: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
-  fim_de_semana: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
-  vai_dar_praia: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
-  vai_ao_jogo: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
-  amanha_no_estado: '#PrevisaoSE #SantaCatarina #PrevisaoDoTempo'
+  padrao: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
+  antes_de_sair: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
+  chove_onde: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
+  fim_de_semana: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
+  vai_dar_praia: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
+  vai_ao_jogo: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
+  amanha_no_estado: '#PrevisaoSergipe #Sergipe #PrevisaoDoTempo'
 legenda:
   abrangencia: em Sergipe
   unidade: cidade

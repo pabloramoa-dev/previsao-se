@@ -7,6 +7,8 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/token_health.yml'
+      - 'config/estado.yaml'
+      - 'config/brand.yml'
 permissions:
   contents: read
 jobs:
@@ -24,6 +26,8 @@ jobs:
           IG_ACCESS_TOKEN: ${{ secrets.IG_ACCESS_TOKEN }}
           META_GRAPH_VERSION: ${{ vars.META_GRAPH_VERSION || 'v26.0' }}
           EXPECTED_IG_USERNAME: ${{ vars.EXPECTED_IG_USERNAME }}
+          AUTOMATION_ENABLED: ${{ vars.AUTOMATION_ENABLED }}
+          IG_CONNECTED_AT: ${{ vars.IG_CONNECTED_AT }}
         run: |
           python - <<'PY'
           import json, os
@@ -31,8 +35,12 @@ jobs:
           from src.previsao.publish.instagram import verify_destination
           missing = [name for name in ('IG_USER_ID','IG_ACCESS_TOKEN') if not os.environ.get(name)]
           from src.previsao import estado
-          esperado = (os.environ.get('EXPECTED_IG_USERNAME') or estado.handle()).lstrip('@')
-          report = {'publication': False, 'expected_username': esperado}
+          esperado = estado.handle()
+          configured = (os.environ.get('EXPECTED_IG_USERNAME') or '').lstrip('@')
+          from datetime import datetime, timezone
+          from src.previsao.publish.janela import avaliar
+          liberada, motivo = avaliar(os.environ.get('IG_CONNECTED_AT', ''), datetime.now(timezone.utc))
+          report = {'publication': False, 'expected_username': esperado, 'configured_username_matches': configured == esperado, 'automation_enabled': os.environ.get('AUTOMATION_ENABLED') == 'true', 'connection_window_open': liberada, 'connection_window_reason': motivo}
           if missing:
               report.update(status='blocked', reason='missing_credentials', missing=missing)
           else:

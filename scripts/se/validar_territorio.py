@@ -1,4 +1,4 @@
-"""Verifica a cobertura municipal e o rodízio catarinense."""
+"""Verifica a cobertura municipal e o rodízio sergipano."""
 import json
 from collections import Counter
 from pathlib import Path
