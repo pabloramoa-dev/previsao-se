@@ -1,1 +1,42 @@
-{"versao": 1, "municipios": {}}
+{
+ "atualizado_em": "2026-12-14T15:16:45-03:00",
+ "municipios": {
+  "boquim": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "caninde_de_sao_francisco": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "japoata": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "lagarto": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "nossa_senhora_aparecida": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "santo_amaro_das_brotas": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-14",
+   "vezes": 1
+  }
+ },
+ "versao": 1
+}
