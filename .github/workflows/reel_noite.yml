@@ -69,6 +69,7 @@ env:
 concurrency:
   group: canal-publicacao
   cancel-in-progress: false
+  queue: max
 
 jobs:
   # Job separado, e não um passo: o que ele evita é justamente o custo dos
@@ -124,21 +125,24 @@ jobs:
           agora = datetime.datetime.now(
               datetime.timezone(datetime.timedelta(hours=int(os.environ['FUSO_UTC']))))
           hh, mm = (int(x) for x in os.environ['PRAZO'].split(':'))
-          atrasado = not manual and agora > agora.replace(
-              hour=hh, minute=mm, second=0, microsecond=0)
+          h_alvo, m_alvo = (int(x) for x in os.environ['ALVO'].split(':'))
+          inicio = agora.replace(hour=h_alvo, minute=m_alvo, second=0, microsecond=0) - datetime.timedelta(
+              minutes=int(os.environ['PREPARO_MIN']) + 10)
+          fim = agora.replace(hour=hh, minute=mm, second=0, microsecond=0)
+          fora_da_janela = not manual and not inicio <= agora <= fim
 
-          pular = 'sim' if ((ja and not ignorar) or atrasado) else 'nao'
+          pular = 'sim' if ((ja and not ignorar) or fora_da_janela) else 'nao'
           print(f'hoje={hoje} agora={agora:%H:%M} pular={pular} '
                 f'publicar={publicar} publicacoes_hoje={len(ja)} '
-                f'fora_do_prazo={atrasado}')
+                f'fora_da_janela={fora_da_janela}')
           with open(os.environ['GITHUB_OUTPUT'], 'a', encoding='utf-8') as saida:
               saida.write(f'pular={pular}\n')
               saida.write(f'publicar={str(publicar).lower()}\n')
 
           resumo = pathlib.Path(os.environ['GITHUB_STEP_SUMMARY'])
-          if atrasado and not ja:
+          if fora_da_janela and not ja:
               resumo.write_text(
-                  f'### Disparo às {agora:%H:%M}, depois do prazo ({os.environ["PRAZO"]})\n\n'
+                  f'### Disparo às {agora:%H:%M}, fora da janela ({inicio:%H:%M}–{fim:%H:%M})\n\n'
                   'Nada foi preparado nem publicado. Para publicar mesmo assim, '
                   'use o botão "Run workflow".\n', encoding='utf-8')
           elif pular == 'sim':
@@ -166,7 +170,7 @@ jobs:
       PREVISAO_MOTOR: ${{ vars.PREVISAO_MOTOR || 'hyperframes' }}
     steps:
       # Sempre a ponta da main, e NÃO o commit do disparo: um agendamento
-      # atrasado que ficou esperando na fila de concorrência carregaria a fila
+      # fora_da_janela que ficou esperando na fila de concorrência carregaria a fila
       # editorial antiga (sem o Reel que acabou de sair) e as três travas
       # deixariam passar um Reel repetido.
       - uses: actions/checkout@v4
