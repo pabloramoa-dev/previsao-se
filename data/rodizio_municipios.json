@@ -1,6 +1,12 @@
 {
- "atualizado_em": "2026-12-14T15:16:45-03:00",
+ "atualizado_em": "2026-12-15T07:22:28-03:00",
  "municipios": {
+  "aracaju": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-15",
+   "vezes": 1
+  },
   "boquim": {
    "origem": "reel",
    "turno": "manha",
@@ -11,6 +17,18 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "cedro_de_sao_joao": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "itabaianinha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-15",
    "vezes": 1
   },
   "japoata": {
@@ -31,10 +49,28 @@
    "ultima": "2026-12-14",
    "vezes": 1
   },
+  "poco_redondo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-15",
+   "vezes": 1
+  },
   "santo_amaro_das_brotas": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "sao_miguel_do_aleixo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "simao_dias": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-15",
    "vezes": 1
   }
  },
