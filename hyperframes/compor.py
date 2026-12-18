@@ -374,8 +374,11 @@ def cena_numero(p, cena, bat):
     b = bat[cena["batidas"][0]]
     d = b["dados"]
     num = str(d.get("numero", ""))
-    digitos = "".join(ch for ch in num if ch.isdigit() or ch in ",.-")
-    sufixo = num[len(digitos):] if num.startswith(digitos) else ""
+    # Só separar valores numéricos simples de suas unidades. Períodos e
+    # intervalos devem permanecer inteiros, inclusive ao iniciar a animação.
+    valor = re.fullmatch(r"([+-]?\d+(?:[.,]\d+)?)(\s*(?:°C|°|%|mm|km/h|h))?", num)
+    digitos = valor.group(1) if valor else num
+    sufixo = (valor.group(2) or "") if valor else ""
     chuva = "%" in sufixo or "CHUVA" in d.get("sub", "").upper()
     sid = cena["id"]
     if chuva:
@@ -404,7 +407,7 @@ def cena_numero(p, cena, bat):
  <div class="nu-veu"></div>
  <div class="nu-icone">{icone}</div>
  <div class="nu-rot" data-layout-allow-overlap="true">{esc(d.get("sub", ""))}</div>
- <div class="nu-val"><span class="nu-dig" data-alvo="{esc(digitos or 0)}">{esc(digitos or num)}</span><span class="nu-suf">{esc(sufixo)}</span></div>
+ <div class="nu-val"><span class="nu-dig" data-alvo="{esc(digitos)}">{esc(digitos)}</span><span class="nu-suf">{esc(sufixo)}</span></div>
  {carimbo}'''
     return _scene(cena, p, bg, miolo)
 
