@@ -28,11 +28,12 @@ jobs:
           python3 - <<'PY' > relatorio.md
           import json, os, subprocess, datetime as dt
           from zoneinfo import ZoneInfo
+          from scripts.resgate_publicacao import publicado
           agora = dt.datetime.now(ZoneInfo('America/Maceio')); hoje = agora.date().isoformat()
           fila = json.load(open('data/editorial_queue.json')) if os.path.exists('data/editorial_queue.json') else []
           pub = [i for i in fila if i.get('status') == 'published' and str(i.get('published_at', ''))[:10] == hoje]
-          manha = [i for i in pub if i.get('format') != 'amanha_no_estado']
-          noite = [i for i in pub if i.get('format') == 'amanha_no_estado']
+          manha = publicado(fila, 'manha', hoje)
+          noite = publicado(fila, 'noite', hoje)
           incertos = [i for i in fila if i.get('status') in ('publishing', 'unknown')]
           desde = (dt.datetime.now(dt.timezone.utc) - dt.timedelta(hours=24)).isoformat()
           runs = json.loads(subprocess.check_output(['gh', 'run', 'list', '--limit', '80', '--json',
@@ -47,7 +48,8 @@ jobs:
           for r in falhas[:15]: print(f'  - {r["name"]} ({r["event"]}): {r["url"]}')
           trava = os.path.exists('data/trava_meta.json')
           if trava: print('- **trava da Meta ativa** (data/trava_meta.json): rode "Health — conexão com a Meta"')
-          grave = bool(falhas or incertos or trava)
+          turno_ausente = (agora.hour >= 8 and not manha) or (agora.hour >= 20 and not noite)
+          grave = bool(falhas or incertos or trava or turno_ausente)
           open(os.environ['GITHUB_ENV'], 'a').write(f'GRAVE={"1" if grave else "0"}\n')
           PY
           cat relatorio.md >> "$GITHUB_STEP_SUMMARY"

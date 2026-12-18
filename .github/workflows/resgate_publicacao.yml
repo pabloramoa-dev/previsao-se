@@ -10,6 +10,9 @@ on:
   repository_dispatch:
     types: [resgate]
   schedule:
+    - cron: '17 9 * * *'   # 06:17: recuperar cedo se o principal não iniciou
+    - cron: '17 10 * * *'  # 07:17: segunda oportunidade, sem duplicar
+    - cron: '17 11 * * *'  # 08:17: conferir confirmação da Meta
     - cron: '40 12 * * *'  # 09:40 America/Maceio
     - cron: '40 13 * * *'  # 10:40 America/Maceio
     - cron: '10 21 * * *'  # 18:10 America/Maceio

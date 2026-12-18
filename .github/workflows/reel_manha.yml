@@ -99,6 +99,7 @@ jobs:
         run: |
           python3 - <<'PY'
           import datetime, json, os, pathlib
+          from scripts.resgate_publicacao import publicado
 
           # As caixinhas do disparo manual só existem no disparo manual. Em cron
           # e em repository_dispatch não há `inputs`, e a combinação A && B || C
@@ -115,10 +116,8 @@ jobs:
           itens = json.loads(fila.read_text(encoding='utf-8')) if fila.exists() else []
           # Só conta o turno da MANHÃ: a previsão de amanhã (Bia, 18h) é do
           # turno da noite e não trava este Reel.
-          ja = [i for i in itens
-                if i.get('status') == 'published'
-                and str(i.get('published_at', ''))[:10] == hoje
-                and i.get('format') != 'amanha_no_estado']
+          confirmado = publicado(itens, 'manha', hoje)
+          ja = [confirmado] if confirmado else []
 
           # Disparo automático fora do prazo não publica: a previsão do turno
           # já perdeu o sentido. O disparo manual decide por conta própria.
@@ -145,6 +144,8 @@ jobs:
                   f'### Disparo às {agora:%H:%M}, fora da janela ({inicio:%H:%M}–{fim:%H:%M})\n\n'
                   'Nada foi preparado nem publicado. Para publicar mesmo assim, '
                   'use o botão "Run workflow".\n', encoding='utf-8')
+              if agora > fim:
+                  raise SystemExit('::error::Prazo da manhã encerrado sem media_id confirmado')
           elif pular == 'sim':
               resumo.write_text(
                   f'### Reel de {hoje} já publicado\n\n'

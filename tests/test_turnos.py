@@ -146,7 +146,7 @@ def test_workflow_da_noite_tem_travas_e_horario_da_tarde():
 def test_workflow_da_manha_escolhe_so_pauta_do_dia():
     texto = MANHA.read_text(encoding='utf-8')
     assert '--turno manha' in texto
-    assert "i.get('format') != 'amanha_no_estado'" in texto
+    assert "publicado(itens, 'manha', hoje)" in texto
 
 
 # --- 17/09/2026: preparar antes, publicar na hora -------------------------
