@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-17T21:37:12-03:00",
+ "atualizado_em": "2026-12-18T09:17:49-03:00",
  "municipios": {
   "aracaju": {
    "origem": "reel",
@@ -25,15 +25,33 @@
    "ultima": "2026-12-16",
    "vezes": 1
   },
+  "carmopolis": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
   "cedro_de_sao_joao": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-15",
    "vezes": 1
   },
+  "feira_nova": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
   "graccho_cardoso": {
    "origem": "reel",
    "turno": "noite",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "itabaiana": {
+   "origem": "reel",
+   "turno": "manha",
    "ultima": "2026-12-18",
    "vezes": 1
   },
@@ -103,6 +121,12 @@
    "ultima": "2026-12-14",
    "vezes": 1
   },
+  "nossa_senhora_de_lourdes": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
+   "vezes": 1
+  },
   "pedrinhas": {
    "origem": "reel",
    "turno": "noite",
@@ -131,6 +155,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-17",
+   "vezes": 1
+  },
+  "salgado": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
    "vezes": 1
   },
   "santa_luzia_do_itanhy": {
@@ -179,6 +209,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-17",
+   "vezes": 1
+  },
+  "umbauba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-18",
    "vezes": 1
   }
  },
