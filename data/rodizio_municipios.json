@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-18T09:17:49-03:00",
+ "atualizado_em": "2026-12-18T18:00:51-03:00",
  "municipios": {
   "aracaju": {
    "origem": "reel",
@@ -35,6 +35,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "cristinapolis": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "feira_nova": {
@@ -81,9 +87,9 @@
   },
   "lagarto": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-14",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 2
   },
   "malhador": {
    "origem": "reel",
@@ -151,10 +157,34 @@
    "ultima": "2026-12-16",
    "vezes": 1
   },
+  "porto_da_folha": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "propria": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "riachao_do_dantas": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-17",
+   "vezes": 1
+  },
+  "riachuelo": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "ribeiropolis": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "salgado": {
