@@ -4922,7 +4922,7 @@
     "created_at": "2026-12-18T17:25:18.390885-03:00",
     "expires_at": "2026-12-18T19:25:09-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -5171,7 +5171,7 @@
     "created_at": "2026-12-18T17:25:18.390885-03:00",
     "expires_at": "2026-12-18T19:25:09-03:00",
     "vetoes": [],
-    "status": "ready",
+    "status": "expired",
     "confidence": 75.0,
     "language": "forecast"
   },
@@ -5229,7 +5229,749 @@
     "created_at": "2026-12-18T17:25:18.390885-03:00",
     "expires_at": "2026-12-18T19:25:09-03:00",
     "vetoes": [],
+    "status": "expired",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "fim_de_semana",
+    "topic": "fim_de_semana",
+    "location_ids": [
+      "aracaju",
+      "estancia",
+      "itabaiana",
+      "lagarto",
+      "nossa_senhora_da_gloria",
+      "propria",
+      "amparo_do_sao_francisco",
+      "aquidaba",
+      "areia_branca",
+      "cumbe",
+      "gararu",
+      "indiaroba",
+      "itabi",
+      "riachao_do_dantas",
+      "sao_domingos",
+      "simao_dias",
+      "siriri",
+      "tomar_do_geru"
+    ],
+    "facts": {
+      "aracaju": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "estancia": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itabaiana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagarto": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "nossa_senhora_da_gloria": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "propria": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "amparo_do_sao_francisco": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "aquidaba": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "areia_branca": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cumbe": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "gararu": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "indiaroba": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itabi": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "riachao_do_dantas": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_domingos": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "simao_dias": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "siriri": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "tomar_do_geru": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 5,
+      "novelty": 5
+    },
+    "extra": {
+      "dates": [
+        "2026-12-19",
+        "2026-12-20"
+      ],
+      "forecast": {
+        "2026-12-19": [
+          {
+            "id": "aracaju",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "estancia",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itabaiana",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "lagarto",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "nossa_senhora_da_gloria",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "propria",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "amparo_do_sao_francisco",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "aquidaba",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "areia_branca",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cumbe",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "gararu",
+            "max_c": 37,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "indiaroba",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itabi",
+            "max_c": 36,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "riachao_do_dantas",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_domingos",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "simao_dias",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "siriri",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "tomar_do_geru",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ],
+        "2026-12-20": [
+          {
+            "id": "aracaju",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "estancia",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itabaiana",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "lagarto",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "nossa_senhora_da_gloria",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "propria",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "amparo_do_sao_francisco",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "aquidaba",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "areia_branca",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "cumbe",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "gararu",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "indiaroba",
+            "max_c": 31,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "itabi",
+            "max_c": 35,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "riachao_do_dantas",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "sao_domingos",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "simao_dias",
+            "max_c": 34,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "siriri",
+            "max_c": 33,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          },
+          {
+            "id": "tomar_do_geru",
+            "max_c": 32,
+            "rain_probability_pct": null,
+            "wind_gust_max_kmh": null
+          }
+        ]
+      }
+    },
+    "total": 20,
+    "classification": "reel_priority",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "1707cb7240f6fc74b5a9",
+    "dedupe_key": "e64d964486df5784f3aebaa9edc935038af8a9f5136144cef3063f6152f4a221",
+    "created_at": "2026-12-19T05:25:20.556144-03:00",
+    "expires_at": "2026-12-19T07:25:13-03:00",
+    "vetoes": [],
     "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "amanha_no_estado",
+    "topic": "amanha",
+    "location_ids": [
+      "aracaju",
+      "estancia",
+      "itabaiana",
+      "lagarto",
+      "nossa_senhora_da_gloria",
+      "propria",
+      "amparo_do_sao_francisco",
+      "aquidaba",
+      "areia_branca",
+      "cumbe",
+      "gararu",
+      "indiaroba",
+      "itabi",
+      "riachao_do_dantas",
+      "sao_domingos",
+      "simao_dias",
+      "siriri",
+      "tomar_do_geru"
+    ],
+    "facts": {
+      "aracaju": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "estancia": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itabaiana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagarto": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "nossa_senhora_da_gloria": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "propria": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "amparo_do_sao_francisco": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "aquidaba": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "areia_branca": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cumbe": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "gararu": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "indiaroba": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itabi": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "riachao_do_dantas": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_domingos": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "simao_dias": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "siriri": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "tomar_do_geru": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 4,
+      "novelty": 3
+    },
+    "extra": {
+      "date": "2026-12-20"
+    },
+    "total": 18,
+    "classification": "reel",
+    "turno": "noite",
+    "character": "bia",
+    "hook_key": "0d78adeb20771e416e3a",
+    "dedupe_key": "5945a9c262141724937af19e7b719ea877dbc1a3c96c8970faabdec321eb40b9",
+    "created_at": "2026-12-19T05:25:20.556144-03:00",
+    "expires_at": "2026-12-19T07:25:13-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "antes_de_sair",
+    "topic": "resumo",
+    "location_ids": [
+      "aracaju",
+      "estancia",
+      "itabaiana",
+      "lagarto",
+      "nossa_senhora_da_gloria",
+      "propria",
+      "amparo_do_sao_francisco",
+      "aquidaba",
+      "areia_branca",
+      "cumbe",
+      "gararu",
+      "indiaroba",
+      "itabi",
+      "riachao_do_dantas",
+      "sao_domingos",
+      "simao_dias",
+      "siriri",
+      "tomar_do_geru"
+    ],
+    "facts": {
+      "aracaju": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "estancia": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itabaiana": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "lagarto": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "nossa_senhora_da_gloria": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "propria": {
+        "max_c": 35,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "amparo_do_sao_francisco": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "aquidaba": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "areia_branca": {
+        "max_c": 32,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "cumbe": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "gararu": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "indiaroba": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "itabi": {
+        "max_c": 36,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "riachao_do_dantas": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "sao_domingos": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "simao_dias": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "siriri": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "tomar_do_geru": {
+        "max_c": 34,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 3,
+      "urgency": 3,
+      "contrast": 3,
+      "shareability": 3,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "5f879fa40fc14ebff534",
+    "dedupe_key": "0c0d155b3afba1bdb3640471b2e6fa2ee5527471203c9aec4b37cd08f180c376",
+    "created_at": "2026-12-19T05:25:20.556144-03:00",
+    "expires_at": "2026-12-19T07:25:13-03:00",
+    "vetoes": [],
+    "status": "published",
+    "confidence": 75.0,
+    "language": "forecast",
+    "claimed_at": "2026-12-19T06:00:07-03:00",
+    "published_at": "2026-12-19T06:01:35-03:00",
+    "media_id": "18123519472784391",
+    "retencao": {
+      "versao": "gancho_factual_v2",
+      "gancho": "Hoje em Sergipe: calor forte, com até 37 graus e chuva à tarde.",
+      "tema": "chuva",
+      "cta": "Comente sua cidade que a gente responde.",
+      "duracao_s": 31.96,
+      "capa_s": 0.55
+    }
+  },
+  {
+    "format": "chove_onde",
+    "topic": "janela_chuva",
+    "location_ids": [
+      "cumbe"
+    ],
+    "facts": {
+      "cumbe": {
+        "max_c": 33,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 4,
+      "urgency": 4,
+      "contrast": 0,
+      "shareability": 4,
+      "novelty": 5
+    },
+    "extra": {},
+    "total": 17,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "b0277fd70c68032f3563",
+    "dedupe_key": "c668384e29bc0457eea545f91d2d17fa41e8fcbf52aec9f1642c542f6ae39d22",
+    "created_at": "2026-12-19T05:25:20.556144-03:00",
+    "expires_at": "2026-12-19T07:25:13-03:00",
+    "vetoes": [],
+    "status": "ready",
+    "confidence": 75.0,
+    "language": "forecast"
+  },
+  {
+    "format": "chove_onde",
+    "topic": "temperatura",
+    "location_ids": [
+      "aracaju",
+      "gararu"
+    ],
+    "facts": {
+      "aracaju": {
+        "max_c": 31,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      },
+      "gararu": {
+        "max_c": 37,
+        "rain_probability_pct": null,
+        "wind_gust_max_kmh": null
+      }
+    },
+    "parts": {
+      "utility": 5,
+      "urgency": 4,
+      "contrast": 3,
+      "shareability": 3,
+      "novelty": 0
+    },
+    "extra": {
+      "contrast": {
+        "spread": 6.0,
+        "threshold": 4,
+        "relevant": true,
+        "crosses_gust_threshold": false,
+        "low": {
+          "id": "aracaju",
+          "name": "Aracaju",
+          "value": 31.0
+        },
+        "high": {
+          "id": "gararu",
+          "name": "Gararu",
+          "value": 37.0
+        },
+        "available_locations": 18
+      }
+    },
+    "total": 15,
+    "classification": "reel",
+    "turno": "manha",
+    "character": "bira",
+    "hook_key": "cbf0899e822b904828e4",
+    "dedupe_key": "6b1474da5b1f4a21c196a830641bf6e40506a7328f5761a9e07a94141ea4c4f1",
+    "created_at": "2026-12-19T05:25:20.556144-03:00",
+    "expires_at": "2026-12-19T07:25:13-03:00",
+    "vetoes": [
+      "sem_mudanca_material"
+    ],
+    "status": "blocked",
     "confidence": 75.0,
     "language": "forecast"
   }

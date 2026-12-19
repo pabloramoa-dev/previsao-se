@@ -1,10 +1,22 @@
 {
- "atualizado_em": "2026-12-18T18:00:51-03:00",
+ "atualizado_em": "2026-12-19T06:01:35-03:00",
  "municipios": {
+  "amparo_do_sao_francisco": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "aracaju": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-15",
+   "vezes": 1
+  },
+  "areia_branca": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "boquim": {
@@ -43,16 +55,34 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "cumbe": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "feira_nova": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "gararu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
+   "vezes": 1
+  },
   "graccho_cardoso": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "indiaroba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-19",
    "vezes": 1
   },
   "itabaiana": {
@@ -220,8 +250,8 @@
   "simao_dias": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-15",
-   "vezes": 1
+   "ultima": "2026-12-19",
+   "vezes": 2
   },
   "siriri": {
    "origem": "reel",
