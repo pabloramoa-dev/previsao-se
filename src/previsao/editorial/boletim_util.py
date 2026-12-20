@@ -5,7 +5,7 @@ O que a pessoa precisa para decidir o dia, nesta ordem:
   2. ONDE e A QUE HORAS chove              -> horário, nunca só "%"
   3. quanto calor faz de verdade           -> sensação térmica e UV, quando o dado existe
   4. o quadro das regiões                  -> a voz só diz a faixa
-  5. uma dica prática                      -> água, protetor, guarda-chuva
+  5. uma dica prática                      -> guarda-chuva ou casaco
   6. CTA curto                             -> a central de atendimento responde
 
 Regras:
@@ -452,9 +452,8 @@ def batidas_util(snapshot, amanha, cidades):
                    key=lambda l: l['inmet']['umidade_min'])
     if secos:
         u = secos[0]['inmet']['umidade_min']
-        b.append(batida(f"Tempo seco: umidade de até {u} por cento {_em(secos[0]['name'])}. "
-                        'Evite exercício no meio da tarde.', 'gancho',
-                        f"Tempo seco: umidade de até {u}% {_em(secos[0]['name'])}. Evite exercício no meio da tarde.",
+        b.append(batida(f"Tempo seco: umidade de até {u} por cento {_em(secos[0]['name'])}.", 'gancho',
+                        f"Tempo seco: umidade de até {u}% {_em(secos[0]['name'])}.",
                         numero=f'{u}%', tema='seco', sub='UMIDADE DO AR · ' + quando.upper(),
                         local=secos[0]['name'].upper()))
 
@@ -485,10 +484,7 @@ def batidas_util(snapshot, amanha, cidades):
 
     # 6) uma dica prática
     dicas = []
-    if calor_sens or calor_forte or t_max >= 32:
-        dicas.append('beba água')
-    if uv is not None and uv >= 8:
-        dicas.append('use protetor')
+    # Sergipe: sem conselhos de hidratação, protetor solar ou exercícios.
     if grupos:
         j = grupos[0]['janela']
         dicas.append('leve guarda-chuva se for sair ' + PER_FALA[j[1]] if j and j[0] == 'periodo'
