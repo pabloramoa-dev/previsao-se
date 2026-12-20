@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T06:00:58-03:00",
+ "atualizado_em": "2026-12-20T18:01:47-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -27,8 +27,20 @@
   },
   "boquim": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-14",
+   "turno": "noite",
+   "ultima": "2026-12-21",
+   "vezes": 2
+  },
+  "brejo_grande": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "campo_do_brito": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-21",
    "vezes": 1
   },
   "caninde_de_sao_francisco": {
@@ -89,6 +101,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "general_maynard": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-21",
    "vezes": 1
   },
   "graccho_cardoso": {
@@ -225,9 +243,9 @@
   },
   "poco_redondo": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-15",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-21",
+   "vezes": 2
   },
   "poco_verde": {
    "origem": "reel",
@@ -267,9 +285,9 @@
   },
   "salgado": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-21",
+   "vezes": 2
   },
   "santa_luzia_do_itanhy": {
    "origem": "reel",
