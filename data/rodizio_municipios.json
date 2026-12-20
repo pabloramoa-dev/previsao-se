@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-19T18:00:53-03:00",
+ "atualizado_em": "2026-12-20T06:00:58-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -34,8 +34,8 @@
   "caninde_de_sao_francisco": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-14",
-   "vezes": 1
+   "ultima": "2026-12-20",
+   "vezes": 2
   },
   "carira": {
    "origem": "reel",
@@ -67,10 +67,22 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "estancia": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "feira_nova": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-18",
+   "vezes": 1
+  },
+  "frei_paulo": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "gararu": {
@@ -205,6 +217,12 @@
    "ultima": "2026-12-17",
    "vezes": 1
   },
+  "pirambu": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 1
+  },
   "poco_redondo": {
    "origem": "reel",
    "turno": "manha",
@@ -231,9 +249,9 @@
   },
   "riachao_do_dantas": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-17",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-20",
+   "vezes": 2
   },
   "riachuelo": {
    "origem": "reel",
@@ -287,6 +305,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-17",
+   "vezes": 1
+  },
+  "telha": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-20",
    "vezes": 1
   },
   "tobias_barreto": {
