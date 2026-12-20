@@ -45,7 +45,9 @@ def cards(p,snap,partial):
             temp=city.get('max')
             old=today.get(name,{})
             ref=old.get('max_c') if night else None
-            if partial and night: ref=(old.get('inmet') or {}).get('temp_max')
+            if partial and night:
+                ref=(old.get('inmet') or {}).get('temp_max')
+                temp=(loc.get('inmet') or {}).get('temp_max')
             comparison=''
             if temp is not None and ref is not None:
                 delta=round(temp)-round(ref)
@@ -99,13 +101,64 @@ def enrich(page,p,snap,partial=False):
     """.replace('ANGLES',json.dumps(art['angles'])).replace('ITEMS',json.dumps([{k:v[k] for k in ('scene','row','start','end')} for v in items]))
     return page.replace('<div id="bancada"',''.join(content)+'<div id="bancada"').replace('if (dado) {','if (dado && c.tipo !== "quadro") {').replace('window.__timelines["main"] = tl;',js+'window.__timelines["main"] = tl;')
 
-def narrate(beats):
+def narrate(beats, snapshot=None, formato=None):
     """Tempo de leitura para cada linha, com a mesma ordem e máximas do quadro."""
     result=[]
     for beat in beats:
         rows=(beat.get('dados') or {}).get('cidades') if beat.get('tipo')=='resumo' else None
         if rows and all(isinstance(r.get('max'),(float,int)) and r.get('nome') for r in rows):
-            text=' '.join(f"{r['nome']}, {round(r['max'])} graus." for r in rows)
+            text=' '.join(f"Em {r['nome']}, a máxima prevista é de {round(r['max'])} graus." for r in rows)
+            if snapshot:
+                text += ' ' + contexto_diario(snapshot, formato)
             beat=dict(beat,fala=text,legenda=text)
         result.append(beat)
     return result
+
+
+def contexto_diario(snapshot, formato):
+    """Destaques locais e comparação de dias completos, sem inventar observações."""
+    from datetime import date, timedelta
+    from src.previsao.editorial.boletim_util import _n, _hoje_parcial, consenso
+    fc = snapshot.get('forecast') or {}
+    night = formato in ('amanha_no_estado', 'amanha_no_rio')
+    target = fc.get('tomorrow' if night else 'today') or {}
+    locs = target.get('locations') or []
+    parts = []
+    hot = [l for l in locs if _n(consenso(l, 'max_c'))]
+    if hot:
+        h = max(hot, key=lambda l: consenso(l, 'max_c'))
+        value = round(consenso(h, 'max_c'))
+        if value >= 32:
+            parts.append(f"O calor se destaca em {h['name']}, com máxima prevista de {value} graus.")
+    wet = [l for l in locs if _n(consenso(l, 'rain_mm')) and consenso(l, 'rain_mm') >= 2]
+    if wet:
+        w = max(wet, key=lambda l: consenso(l, 'rain_mm'))
+        parts.append(f"Entre as cidades consultadas, a maior quantidade de chuva está prevista em {w['name']}, "
+                     f"com cerca de {round(consenso(w, 'rain_mm'))} milímetros no dia.")
+    today, tomorrow = fc.get('today') or {}, fc.get('tomorrow') or {}
+    try:
+        consecutive = date.fromisoformat(tomorrow['date']) == date.fromisoformat(today['date']) + timedelta(days=1)
+    except (KeyError, TypeError, ValueError):
+        consecutive = False
+    if not consecutive:
+        return ' '.join(parts)
+    old = {l['id']: l for l in today.get('locations', []) if l.get('id')}
+    changes = []
+    partial = _hoje_parcial(snapshot)
+    for a in tomorrow.get('locations', []):
+        h = old.get(a.get('id'))
+        if not h:
+            continue
+        before, after = (h.get('inmet') or {}).get('temp_max'), (a.get('inmet') or {}).get('temp_max')
+        if not (_n(before) and _n(after)):
+            if partial:
+                continue
+            before, after = consenso(h, 'max_c'), consenso(a, 'max_c')
+        if _n(before) and _n(after) and abs(round(after) - round(before)) >= 2:
+            changes.append((abs(after-before), a['name'], round(before), round(after)))
+    if changes:
+        _, name, before, after = max(changes)
+        verb = 'sobe' if after > before else 'cai'
+        parts.append(f"Em {name}, a previsão indica que a máxima {verb} de {before} graus hoje "
+                     f"para {after} graus amanhã.")
+    return ' '.join(parts)

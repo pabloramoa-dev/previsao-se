@@ -8,7 +8,7 @@ def test_regional():
     city=dict(nome='Propriá',max=34)
     original=dict(tipo='resumo',dados=dict(cidades=[city]))
     beat=se.narrate([original])[0]
-    assert 'fala' not in original and beat['fala']=='Propriá, 34 graus.'
+    assert 'fala' not in original and beat['fala']=='Em Propriá, a máxima prevista é de 34 graus.'
     p=dict(formato='amanha_no_estado',data_previsao='2026-12-12',dur=11,batidas=[beat],
            cenas=[dict(tipo='quadro',batidas=[0],ini=6,id='q')],palavras=[dict(s=6,w='Propriá,')])
     fc=dict(today=dict(locations=[dict(name='Propriá',max_c=35)]),

@@ -12,8 +12,8 @@ from ... import estado as _estado
 ROOT = Path(__file__).resolve().parents[4]
 PACKAGE = 'src.previsao.render.characters'
 PRESETS = {
-    'bira': {'voice': 'pm_alex:0.82+pm_santa:0.18', 'pitch': 1.0, 'speed': 1.04, 'gap': 0.22},
-    'bia': {'voice': 'pf_dora:0.85+af_heart:0.15', 'pitch': 1.0, 'speed': 1.02, 'gap': 0.24},
+    'bira': {'voice': 'pm_alex:0.82+pm_santa:0.18', 'pitch': 1.0, 'speed': 0.94, 'gap': 0.45},
+    'bia': {'voice': 'pf_dora:0.85+af_heart:0.15', 'pitch': 1.0, 'speed': 0.94, 'gap': 0.45},
     'ranzinza': {'voice': 'pm_santa:0.75+pm_alex:0.25', 'pitch': 0.88, 'speed': 0.95, 'gap': 0.30},
     'maria': {'voice': 'pf_dora:0.72+bf_emma:0.28', 'pitch': 0.94, 'speed': 0.95, 'gap': 0.30},
 }

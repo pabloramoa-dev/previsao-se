@@ -315,7 +315,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
 
     if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
         from destaques_se import narrate
-        batidas = narrate(batidas)
+        batidas = narrate(batidas, snapshot, formato)
 
     # 1) voz -> linha do tempo real (com o mesmo corte editorial do Manim)
     segs = narrar(batidas, personagem, work)
