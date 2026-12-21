@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-20T18:01:47-03:00",
+ "atualizado_em": "2026-12-21T06:00:52-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -115,6 +115,12 @@
    "ultima": "2026-12-18",
    "vezes": 1
   },
+  "ilha_das_flores": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 1
+  },
   "indiaroba": {
    "origem": "reel",
    "turno": "manha",
@@ -130,14 +136,14 @@
   "itabaianinha": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-15",
-   "vezes": 1
+   "ultima": "2026-12-21",
+   "vezes": 2
   },
   "itabi": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-16",
-   "vezes": 1
+   "ultima": "2026-12-21",
+   "vezes": 2
   },
   "itaporanga_d_ajuda": {
    "origem": "reel",
@@ -156,6 +162,18 @@
    "turno": "noite",
    "ultima": "2026-12-19",
    "vezes": 2
+  },
+  "laranjeiras": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "macambira": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 1
   },
   "malhada_dos_bois": {
    "origem": "reel",
@@ -333,9 +351,9 @@
   },
   "tobias_barreto": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-21",
+   "vezes": 2
   },
   "tomar_do_geru": {
    "origem": "reel",
