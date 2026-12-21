@@ -1,10 +1,16 @@
 {
- "atualizado_em": "2026-12-21T06:00:52-03:00",
+ "atualizado_em": "2026-12-21T18:01:17-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "aquidaba": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "aracaju": {
@@ -160,8 +166,8 @@
   "lagarto": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 2
+   "ultima": "2026-12-22",
+   "vezes": 3
   },
   "laranjeiras": {
    "origem": "reel",
@@ -202,8 +208,8 @@
   "monte_alegre_de_sergipe": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-17",
-   "vezes": 1
+   "ultima": "2026-12-22",
+   "vezes": 2
   },
   "muribeca": {
    "origem": "reel",
@@ -309,14 +315,26 @@
   },
   "santa_luzia_do_itanhy": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-16",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-22",
+   "vezes": 2
   },
   "santo_amaro_das_brotas": {
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-14",
+   "vezes": 1
+  },
+  "sao_cristovao": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-22",
+   "vezes": 1
+  },
+  "sao_domingos": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "sao_francisco": {
