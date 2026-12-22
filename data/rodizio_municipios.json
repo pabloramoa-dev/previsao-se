@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-22T06:01:11-03:00",
+ "atualizado_em": "2026-12-22T18:01:33-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -29,6 +29,12 @@
    "origem": "reel",
    "turno": "manha",
    "ultima": "2026-12-19",
+   "vezes": 1
+  },
+  "barra_dos_coqueiros": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
    "vezes": 1
   },
   "boquim": {
@@ -99,9 +105,9 @@
   },
   "feira_nova": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 2
   },
   "frei_paulo": {
    "origem": "reel",
@@ -231,9 +237,9 @@
   },
   "nossa_senhora_aparecida": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-14",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 2
   },
   "nossa_senhora_da_gloria": {
    "origem": "reel",
@@ -292,8 +298,8 @@
   "poco_verde": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 2
+   "ultima": "2026-12-23",
+   "vezes": 3
   },
   "porto_da_folha": {
    "origem": "reel",
@@ -336,6 +342,12 @@
    "turno": "noite",
    "ultima": "2026-12-22",
    "vezes": 2
+  },
+  "santana_do_sao_francisco": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 1
   },
   "santo_amaro_das_brotas": {
    "origem": "reel",
@@ -399,9 +411,9 @@
   },
   "umbauba": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-23",
+   "vezes": 2
   }
  },
  "versao": 1
