@@ -20,7 +20,7 @@ def consulta_simulada(agora=None):
                           "Nossa Senhora da Glória", "Pirambu", "Pacatuba", "Simão Dias", "Brejo Grande", "Canindé de São Francisco"],
                  aviso_id="SIMULACAO", url="https://github.com/pabloramoa-dev/previsao-se",
                  descricao="Simulação de teste do pipeline. Chuva entre 50 e 100 mm/dia.")
-    return {"emitido_em": agora.isoformat(), "data": agora.date().isoformat(), "canal": "@previsaose",
+    return {"emitido_em": agora.isoformat(), "data": agora.date().isoformat(), "canal": "@previsaosergipe",
             "simulacao": True, "eventos": [aviso], "avisos_oficiais": [aviso], "publicar": True,
             "publicacao_real": False, "fontes": {}, "decisao": "SIMULAÇÃO — bloqueada para publicação"}
 

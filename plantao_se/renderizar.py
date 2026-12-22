@@ -25,7 +25,7 @@ def roteiro(rel, agora=None):
     if not oficiais:
         raise ValueError("Sem aviso oficial vigente: nada a gerar")
     from padrao_alertas import montar as padrao, cartazes
-    beats, legenda, lista = padrao(oficiais, "Sergipe", "@previsaose", agora, TZ)
+    beats, legenda, lista = padrao(oficiais, "Sergipe", "@previsaosergipe", agora, TZ)
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "LISTA_COMPLETA.txt").write_text(lista, encoding="utf-8")
     fim = min(a["fim"] for a in oficiais)

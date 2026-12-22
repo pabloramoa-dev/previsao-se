@@ -263,7 +263,7 @@ def verificar():
     # Regra do titular (06/12/2026): só aviso oficial verificado vira vídeo.
     # Sinal de modelo fica no relatório, para quem monitora, e nunca é publicado.
     eventos=oficiais
-    rel={"emitido_em":agora.isoformat(),"data":agora.date().isoformat(),"canal":"@previsaose",
+    rel={"emitido_em":agora.isoformat(),"data":agora.date().isoformat(),"canal":"@previsaosergipe",
          "eventos":eventos,"sinais_modelos":previstos[:50],"publicar":bool(eventos),"publicacao_real":False,"avisos_oficiais":oficiais,
          "fontes":fontes,"municipios_cadastrados":len(cadastro),"municipios_modelos":n,
          "decisao":"alerta elegível" if eventos else "sem risco elegível" if all(x["status"]=="ok" for x in fontes.values()) else "inconclusivo: fonte indisponível ou parcial"}
