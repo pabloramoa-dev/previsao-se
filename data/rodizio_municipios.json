@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-21T18:01:17-03:00",
+ "atualizado_em": "2026-12-22T06:01:11-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -47,6 +47,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-21",
+   "vezes": 1
+  },
+  "canhoba": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "caninde_de_sao_francisco": {
@@ -117,9 +123,9 @@
   },
   "graccho_cardoso": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 2
   },
   "ilha_das_flores": {
    "origem": "reel",
@@ -235,6 +241,12 @@
    "ultima": "2026-12-20",
    "vezes": 1
   },
+  "nossa_senhora_das_dores": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 1
+  },
   "nossa_senhora_de_lourdes": {
    "origem": "reel",
    "turno": "manha",
@@ -245,6 +257,12 @@
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-20",
+   "vezes": 1
+  },
+  "pedra_mole": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-22",
    "vezes": 1
   },
   "pedrinhas": {
@@ -352,8 +370,8 @@
   "simao_dias": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 2
+   "ultima": "2026-12-22",
+   "vezes": 3
   },
   "siriri": {
    "origem": "reel",
@@ -375,9 +393,9 @@
   },
   "tomar_do_geru": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-17",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-22",
+   "vezes": 2
   },
   "umbauba": {
    "origem": "reel",
