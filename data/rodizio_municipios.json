@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-23T06:01:32-03:00",
+ "atualizado_em": "2026-12-23T18:01:14-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -69,9 +69,9 @@
   },
   "carira": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-16",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "carmopolis": {
    "origem": "reel",
@@ -88,8 +88,8 @@
   "cristinapolis": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "cumbe": {
    "origem": "reel",
@@ -117,9 +117,9 @@
   },
   "gararu": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "general_maynard": {
    "origem": "reel",
@@ -177,9 +177,9 @@
   },
   "japoata": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-14",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 2
   },
   "lagarto": {
    "origem": "reel",
@@ -346,14 +346,20 @@
   "salgado": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 2
+   "ultima": "2026-12-24",
+   "vezes": 3
   },
   "santa_luzia_do_itanhy": {
    "origem": "reel",
    "turno": "noite",
    "ultima": "2026-12-22",
    "vezes": 2
+  },
+  "santa_rosa_de_lima": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-24",
+   "vezes": 1
   },
   "santana_do_sao_francisco": {
    "origem": "reel",
