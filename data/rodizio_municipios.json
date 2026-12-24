@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T06:01:03-03:00",
+ "atualizado_em": "2026-12-24T18:01:21-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -67,6 +67,12 @@
    "ultima": "2026-12-24",
    "vezes": 3
   },
+  "capela": {
+   "origem": "reel",
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "carira": {
    "origem": "reel",
    "turno": "noite",
@@ -99,9 +105,9 @@
   },
   "estancia": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "feira_nova": {
    "origem": "reel",
@@ -147,9 +153,9 @@
   },
   "itabaiana": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "itabaianinha": {
    "origem": "reel",
@@ -231,9 +237,9 @@
   },
   "muribeca": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-16",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "neopolis": {
    "origem": "reel",
@@ -250,8 +256,8 @@
   "nossa_senhora_da_gloria": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "nossa_senhora_das_dores": {
    "origem": "reel",
@@ -405,9 +411,9 @@
   },
   "simao_dias": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 3
+   "turno": "noite",
+   "ultima": "2026-12-25",
+   "vezes": 4
   },
   "siriri": {
    "origem": "reel",
