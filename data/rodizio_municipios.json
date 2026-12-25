@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-24T18:01:21-03:00",
+ "atualizado_em": "2026-12-25T06:00:55-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -21,9 +21,9 @@
   },
   "araua": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "areia_branca": {
    "origem": "reel",
@@ -103,6 +103,12 @@
    "ultima": "2026-12-19",
    "vezes": 1
   },
+  "divina_pastora": {
+   "origem": "reel",
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 1
+  },
   "estancia": {
    "origem": "reel",
    "turno": "noite",
@@ -166,8 +172,8 @@
   "itabi": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 2
+   "ultima": "2026-12-25",
+   "vezes": 3
   },
   "itaporanga_d_ajuda": {
    "origem": "reel",
@@ -189,9 +195,9 @@
   },
   "lagarto": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 3
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 4
   },
   "laranjeiras": {
    "origem": "reel",
@@ -213,9 +219,9 @@
   },
   "malhador": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "maruim": {
    "origem": "reel",
@@ -243,9 +249,9 @@
   },
   "neopolis": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-17",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-25",
+   "vezes": 2
   },
   "nossa_senhora_aparecida": {
    "origem": "reel",
