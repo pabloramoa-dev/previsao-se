@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T06:00:55-03:00",
+ "atualizado_em": "2026-12-25T18:01:24-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -165,9 +165,9 @@
   },
   "itabaianinha": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 3
   },
   "itabi": {
    "origem": "reel",
@@ -273,9 +273,9 @@
   },
   "nossa_senhora_de_lourdes": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "nossa_senhora_do_socorro": {
    "origem": "reel",
@@ -316,8 +316,8 @@
   "poco_redondo": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 2
+   "ultima": "2026-12-26",
+   "vezes": 3
   },
   "poco_verde": {
    "origem": "reel",
@@ -339,9 +339,9 @@
   },
   "riachao_do_dantas": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 3
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 4
   },
   "riachuelo": {
    "origem": "reel",
@@ -352,8 +352,8 @@
   "ribeiropolis": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "rosario_do_catete": {
    "origem": "reel",
@@ -387,9 +387,9 @@
   },
   "santo_amaro_das_brotas": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-14",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "sao_cristovao": {
    "origem": "reel",
