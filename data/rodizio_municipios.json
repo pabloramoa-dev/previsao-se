@@ -1,11 +1,11 @@
 {
- "atualizado_em": "2026-12-26T06:00:51-03:00",
+ "atualizado_em": "2026-12-26T18:01:16-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "aquidaba": {
    "origem": "reel",
@@ -123,9 +123,9 @@
   },
   "frei_paulo": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "gararu": {
    "origem": "reel",
@@ -225,9 +225,9 @@
   },
   "maruim": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-16",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-27",
+   "vezes": 2
   },
   "moita_bonita": {
    "origem": "reel",
@@ -238,8 +238,8 @@
   "monte_alegre_de_sergipe": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 2
+   "ultima": "2026-12-27",
+   "vezes": 3
   },
   "muribeca": {
    "origem": "reel",
@@ -364,14 +364,14 @@
   "salgado": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 3
+   "ultima": "2026-12-27",
+   "vezes": 4
   },
   "santa_luzia_do_itanhy": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 2
+   "ultima": "2026-12-27",
+   "vezes": 3
   },
   "santa_rosa_de_lima": {
    "origem": "reel",
