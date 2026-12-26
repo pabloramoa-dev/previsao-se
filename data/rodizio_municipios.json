@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-25T18:01:24-03:00",
+ "atualizado_em": "2026-12-26T06:00:51-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -16,8 +16,8 @@
   "aracaju": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-15",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "araua": {
    "origem": "reel",
@@ -28,8 +28,8 @@
   "areia_branca": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "barra_dos_coqueiros": {
    "origem": "reel",
@@ -39,9 +39,9 @@
   },
   "boquim": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 3
   },
   "brejo_grande": {
    "origem": "reel",
@@ -142,8 +142,8 @@
   "graccho_cardoso": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 2
+   "ultima": "2026-12-26",
+   "vezes": 3
   },
   "ilha_das_flores": {
    "origem": "reel",
@@ -321,9 +321,9 @@
   },
   "poco_verde": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 3
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 4
   },
   "porto_da_folha": {
    "origem": "reel",
@@ -405,9 +405,9 @@
   },
   "sao_francisco": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-26",
+   "vezes": 2
   },
   "sao_miguel_do_aleixo": {
    "origem": "reel",
