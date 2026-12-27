@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-27T06:01:04-03:00",
+ "atualizado_em": "2026-12-27T18:02:27-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -178,8 +178,8 @@
   "itaporanga_d_ajuda": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-18",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "japaratuba": {
    "origem": "reel",
@@ -195,9 +195,9 @@
   },
   "lagarto": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 4
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 5
   },
   "laranjeiras": {
    "origem": "reel",
@@ -207,15 +207,15 @@
   },
   "macambira": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "malhada_dos_bois": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "ultima": "2026-12-28",
+   "vezes": 2
   },
   "malhador": {
    "origem": "reel",
@@ -297,9 +297,9 @@
   },
   "pedrinhas": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 3
   },
   "pinhao": {
    "origem": "reel",
@@ -327,9 +327,9 @@
   },
   "porto_da_folha": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-28",
+   "vezes": 3
   },
   "propria": {
    "origem": "reel",
