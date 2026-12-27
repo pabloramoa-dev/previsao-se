@@ -1,0 +1,28 @@
+{
+  "uf": "SE",
+  "estado": "Sergipe",
+  "em": "em Sergipe",
+  "timezone": "America/Maceio",
+  "capital": "Aracaju",
+  "total_municipios": 75,
+  "cidades": [
+    "Aracaju",
+    "Nossa Senhora do Socorro",
+    "Lagarto",
+    "Itabaiana",
+    "São Cristóvão",
+    "Estância",
+    "Tobias Barreto",
+    "Itabaianinha",
+    "Simão Dias",
+    "Nossa Senhora da Glória",
+    "Propriá",
+    "Barra dos Coqueiros",
+    "Poço Redondo",
+    "Itaporanga d'Ajuda",
+    "Capela",
+    "Laranjeiras",
+    "Canindé de São Francisco",
+    "Neópolis"
+  ]
+}
