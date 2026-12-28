@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T06:01:17-03:00",
+ "atualizado_em": "2026-12-28T18:13:09-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -46,8 +46,8 @@
   "brejo_grande": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "campo_do_brito": {
    "origem": "reel",
@@ -94,14 +94,14 @@
   "cristinapolis": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-29",
+   "vezes": 3
   },
   "cumbe": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "divina_pastora": {
    "origem": "reel",
@@ -130,8 +130,8 @@
   "gararu": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-29",
+   "vezes": 3
   },
   "general_maynard": {
    "origem": "reel",
@@ -340,8 +340,8 @@
   "riachao_do_dantas": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 4
+   "ultima": "2026-12-29",
+   "vezes": 5
   },
   "riachuelo": {
    "origem": "reel",
@@ -400,8 +400,8 @@
   "sao_domingos": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "sao_francisco": {
    "origem": "reel",
