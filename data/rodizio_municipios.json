@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T06:00:48-03:00",
+ "atualizado_em": "2026-12-29T18:01:27-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -10,8 +10,8 @@
   "aquidaba": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "aracaju": {
    "origem": "reel",
@@ -21,9 +21,9 @@
   },
   "araua": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "areia_branca": {
    "origem": "reel",
@@ -256,14 +256,14 @@
   "nossa_senhora_aparecida": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "nossa_senhora_da_gloria": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "nossa_senhora_das_dores": {
    "origem": "reel",
@@ -309,9 +309,9 @@
   },
   "pirambu": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "poco_redondo": {
    "origem": "reel",
@@ -435,9 +435,9 @@
   },
   "tobias_barreto": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 4
+   "turno": "noite",
+   "ultima": "2026-12-30",
+   "vezes": 5
   },
   "tomar_do_geru": {
    "origem": "reel",
