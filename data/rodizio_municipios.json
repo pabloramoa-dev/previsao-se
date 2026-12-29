@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-28T18:13:09-03:00",
+ "atualizado_em": "2026-12-29T06:00:48-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -148,14 +148,14 @@
   "ilha_das_flores": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "indiaroba": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-29",
+   "vezes": 3
   },
   "itabaiana": {
    "origem": "reel",
@@ -172,8 +172,8 @@
   "itabi": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 3
+   "ultima": "2026-12-29",
+   "vezes": 4
   },
   "itaporanga_d_ajuda": {
    "origem": "reel",
@@ -292,8 +292,8 @@
   "pedra_mole": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "pedrinhas": {
    "origem": "reel",
@@ -322,8 +322,8 @@
   "poco_verde": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 4
+   "ultima": "2026-12-29",
+   "vezes": 5
   },
   "porto_da_folha": {
    "origem": "reel",
@@ -345,9 +345,9 @@
   },
   "riachuelo": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-19",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-29",
+   "vezes": 2
   },
   "ribeiropolis": {
    "origem": "reel",
