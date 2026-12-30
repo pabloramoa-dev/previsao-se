@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-30T06:01:00-03:00",
+ "atualizado_em": "2026-12-30T18:01:03-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -39,9 +39,9 @@
   },
   "boquim": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 3
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 4
   },
   "brejo_grande": {
    "origem": "reel",
@@ -76,8 +76,8 @@
   "carira": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2026-12-31",
+   "vezes": 3
   },
   "carmopolis": {
    "origem": "reel",
@@ -136,14 +136,14 @@
   "general_maynard": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-21",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "graccho_cardoso": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 3
+   "turno": "noite",
+   "ultima": "2026-12-31",
+   "vezes": 4
   },
   "ilha_das_flores": {
    "origem": "reel",
@@ -196,8 +196,8 @@
   "lagarto": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 5
+   "ultima": "2026-12-31",
+   "vezes": 6
   },
   "laranjeiras": {
    "origem": "reel",
@@ -382,8 +382,8 @@
   "santana_do_sao_francisco": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "ultima": "2026-12-31",
+   "vezes": 2
   },
   "santo_amaro_das_brotas": {
    "origem": "reel",
