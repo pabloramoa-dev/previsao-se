@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-29T18:01:27-03:00",
+ "atualizado_em": "2026-12-30T06:01:00-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -58,8 +58,8 @@
   "canhoba": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "caninde_de_sao_francisco": {
    "origem": "reel",
@@ -111,9 +111,9 @@
   },
   "estancia": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "feira_nova": {
    "origem": "reel",
@@ -279,9 +279,9 @@
   },
   "nossa_senhora_do_socorro": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-20",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 2
   },
   "pacatuba": {
    "origem": "reel",
@@ -315,9 +315,9 @@
   },
   "poco_redondo": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 3
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 4
   },
   "poco_verde": {
    "origem": "reel",
@@ -363,9 +363,9 @@
   },
   "salgado": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-27",
-   "vezes": 4
+   "turno": "manha",
+   "ultima": "2026-12-30",
+   "vezes": 5
   },
   "santa_luzia_do_itanhy": {
    "origem": "reel",
@@ -412,8 +412,8 @@
   "sao_miguel_do_aleixo": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 2
+   "ultima": "2026-12-30",
+   "vezes": 3
   },
   "simao_dias": {
    "origem": "reel",
