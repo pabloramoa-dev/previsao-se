@@ -5,7 +5,7 @@ O que a pessoa precisa para decidir o dia, nesta ordem:
   2. ONDE e A QUE HORAS chove              -> horário, nunca só "%"
   3. quanto calor faz de verdade           -> sensação térmica e UV, quando o dado existe
   4. o quadro das regiões                  -> a voz só diz a faixa
-  5. uma dica prática                      -> guarda-chuva ou casaco
+  5. sem conselhos genéricos; foco na previsão objetiva
   6. CTA curto                             -> a central de atendimento responde
 
 Regras:
@@ -487,19 +487,6 @@ def batidas_util(snapshot, amanha, cidades):
     b.append(batida(fala, 'resumo', cidades=cidades,
                     titulo=('AMANHÃ' if amanha else 'HOJE') + ' NA REGIÃO'))
 
-    # 6) uma dica prática
-    dicas = []
-    # Sergipe: sem conselhos de hidratação, protetor solar ou exercícios.
-    if grupos:
-        j = grupos[0]['janela']
-        dicas.append('leve guarda-chuva se for sair ' + PER_FALA[j[1]] if j and j[0] == 'periodo'
-                     else 'leve guarda-chuva se for sair ' + _periodo(_h(j[0])) if j and j[1]
-                     else 'leve guarda-chuva')
-    if not grupos and t_max < 22:
-        dicas.append('leve um casaco')
-    if dicas:
-        b.append(batida(_lista(dicas)[0].upper() + _lista(dicas)[1:] + '.'))
-
     # 7) CTA curto
     b.append(batida(FALA_FINAL, 'cta',
                     chamada=CHAMADA_FINAL,
@@ -567,9 +554,6 @@ def legenda_util(snapshot, batidas, amanha, assinatura='', hashtags=''):
             extra = f" · chuva {c['hora_chuva']}" if c.get('hora_chuva') else ''
             sens = f" · sensação {c['sensacao']}°" if c.get('sensacao') else ''
             linhas.append(f"📍 {c['nome']}: {c['min']:g}° a {c['max']:g}°{sens}{extra}")
-    dica = next((x for x in batidas[1:] if x['tipo'] == 'nenhum'), None)
-    if dica:
-        linhas += ['', '💡 ' + dica['legenda']]
     cta = next((x for x in batidas if x['tipo'] == 'cta'), None)
     if cta:
         linhas += ['', cta['legenda'] + ' 👇']
