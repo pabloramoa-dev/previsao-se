@@ -57,7 +57,7 @@ def cards(p,snap,partial):
             entries.append(dict(row=i,city=city['nome'],time=time,period=periodo(loc),comparison=comparison))
         if not entries or end-start<.85: continue
         mentioned=sorted([e for e in entries if e['time'] is not None],key=lambda e:e['time'])
-        if len(mentioned)==len(entries) and all(b['time']-a['time']>1 for a,b in zip(mentioned,mentioned[1:])):
+        if len(mentioned)>=min(3,len(entries)) and all(b['time']-a['time']>1 for a,b in zip(mentioned,mentioned[1:])):
             entries=mentioned
             times=[start]+[e['time'] for e in entries[1:]]
         else:
