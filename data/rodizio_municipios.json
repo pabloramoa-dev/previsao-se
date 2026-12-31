@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T06:01:20-03:00",
+ "atualizado_em": "2026-12-31T18:01:19-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -160,8 +160,8 @@
   "itabaiana": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "itabaianinha": {
    "origem": "reel",
@@ -190,8 +190,8 @@
   "japoata": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "lagarto": {
    "origem": "reel",
@@ -238,8 +238,8 @@
   "monte_alegre_de_sergipe": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-27",
-   "vezes": 3
+   "ultima": "2027-01-01",
+   "vezes": 4
   },
   "muribeca": {
    "origem": "reel",
@@ -267,9 +267,9 @@
   },
   "nossa_senhora_das_dores": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "nossa_senhora_de_lourdes": {
    "origem": "reel",
@@ -321,9 +321,9 @@
   },
   "poco_verde": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-29",
-   "vezes": 5
+   "turno": "noite",
+   "ultima": "2027-01-01",
+   "vezes": 6
   },
   "porto_da_folha": {
    "origem": "reel",
@@ -370,8 +370,8 @@
   "santa_luzia_do_itanhy": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-27",
-   "vezes": 3
+   "ultima": "2027-01-01",
+   "vezes": 4
   },
   "santa_rosa_de_lima": {
    "origem": "reel",
