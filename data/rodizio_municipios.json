@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2026-12-31T18:01:19-03:00",
+ "atualizado_em": "2027-01-01T06:02:09-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -64,8 +64,8 @@
   "caninde_de_sao_francisco": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-28",
-   "vezes": 4
+   "ultima": "2027-01-01",
+   "vezes": 5
   },
   "capela": {
    "origem": "reel",
@@ -88,8 +88,8 @@
   "cedro_de_sao_joao": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-24",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "cristinapolis": {
    "origem": "reel",
@@ -220,8 +220,8 @@
   "malhador": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2027-01-01",
+   "vezes": 3
   },
   "maruim": {
    "origem": "reel",
@@ -339,9 +339,9 @@
   },
   "riachao_do_dantas": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-29",
-   "vezes": 5
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 6
   },
   "riachuelo": {
    "origem": "reel",
@@ -393,9 +393,9 @@
   },
   "sao_cristovao": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-22",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-01",
+   "vezes": 2
   },
   "sao_domingos": {
    "origem": "reel",
@@ -442,8 +442,8 @@
   "tomar_do_geru": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-27",
-   "vezes": 3
+   "ultima": "2027-01-01",
+   "vezes": 4
   },
   "umbauba": {
    "origem": "reel",
