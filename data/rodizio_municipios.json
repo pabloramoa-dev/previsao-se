@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T06:02:09-03:00",
+ "atualizado_em": "2027-01-01T18:02:10-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -183,9 +183,9 @@
   },
   "japaratuba": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "japoata": {
    "origem": "reel",
@@ -244,8 +244,8 @@
   "muribeca": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "neopolis": {
    "origem": "reel",
@@ -328,8 +328,8 @@
   "porto_da_folha": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 3
+   "ultima": "2027-01-02",
+   "vezes": 4
   },
   "propria": {
    "origem": "reel",
@@ -352,8 +352,8 @@
   "ribeiropolis": {
    "origem": "reel",
    "turno": "noite",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "rosario_do_catete": {
    "origem": "reel",
@@ -363,9 +363,9 @@
   },
   "salgado": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-30",
-   "vezes": 5
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 6
   },
   "santa_luzia_do_itanhy": {
    "origem": "reel",
@@ -447,9 +447,9 @@
   },
   "umbauba": {
    "origem": "reel",
-   "turno": "manha",
-   "ultima": "2026-12-28",
-   "vezes": 3
+   "turno": "noite",
+   "ultima": "2027-01-02",
+   "vezes": 4
   }
  },
  "versao": 1
