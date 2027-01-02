@@ -1,5 +1,5 @@
 {
- "atualizado_em": "2027-01-01T18:02:10-03:00",
+ "atualizado_em": "2027-01-02T06:01:01-03:00",
  "municipios": {
   "amparo_do_sao_francisco": {
    "origem": "reel",
@@ -28,14 +28,14 @@
   "areia_branca": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-26",
-   "vezes": 2
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "barra_dos_coqueiros": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-23",
-   "vezes": 1
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 2
   },
   "boquim": {
    "origem": "reel",
@@ -172,8 +172,8 @@
   "itabi": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-29",
-   "vezes": 4
+   "ultima": "2027-01-02",
+   "vezes": 5
   },
   "itaporanga_d_ajuda": {
    "origem": "reel",
@@ -250,8 +250,8 @@
   "neopolis": {
    "origem": "reel",
    "turno": "manha",
-   "ultima": "2026-12-25",
-   "vezes": 2
+   "ultima": "2027-01-02",
+   "vezes": 3
   },
   "nossa_senhora_aparecida": {
    "origem": "reel",
@@ -297,9 +297,9 @@
   },
   "pedrinhas": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-28",
-   "vezes": 3
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 4
   },
   "pinhao": {
    "origem": "reel",
@@ -435,9 +435,9 @@
   },
   "tobias_barreto": {
    "origem": "reel",
-   "turno": "noite",
-   "ultima": "2026-12-30",
-   "vezes": 5
+   "turno": "manha",
+   "ultima": "2027-01-02",
+   "vezes": 6
   },
   "tomar_do_geru": {
    "origem": "reel",
