@@ -315,7 +315,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
         except Exception as _erro:
             print(f'[boletim_util] falhou ({_erro!r}); usando o roteiro antigo')
 
-    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
+    if not demo and formato in ('chove_onde', 'antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
         from destaques_se import narrate
         batidas = narrate(batidas, snapshot, formato)
 
@@ -432,7 +432,7 @@ def preparar(personagem, out, snapshot=None, formato='antes_de_sair', topico=Non
     from compor import compor, sincronizar_marca
     sincronizar_marca()   # card "Seguir" e avatar sempre com a marca deste canal
     page = compor(pacote)
-    if not demo and formato in ('antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
+    if not demo and formato in ('chove_onde', 'antes_de_sair', 'rio_antes_de_sair', 'amanha_no_estado'):
         try:
             from destaques_se import enrich
             from src.previsao.editorial.boletim_util import _hoje_parcial
@@ -461,6 +461,43 @@ def conferir(mp4, dur):
     return data
 
 
+ALVO_LUFS = -14.0          # mesmo volume dos comunicados em dupla
+PICO_LIMITE = 0.617        # -4,2 dBFS no limitador: sobra folga para o AAC
+
+
+def medir_som(arquivo, filtro=''):
+    """Volume integrado (LUFS) do áudio, com um filtro opcional antes da medição."""
+    cadeia = (filtro + ',' if filtro else '') + 'ebur128'
+    r = subprocess.run(['ffmpeg', '-hide_banner', '-nostats', '-i', str(arquivo), '-map', '0:a:0',
+                        '-af', cadeia, '-f', 'null', '-'], capture_output=True, text=True, check=True)
+    return float(re.findall(r'I:\s+(-?[\d.]+|-inf)\s+LUFS', r.stderr.split('Summary:')[-1])[-1])
+
+
+def filtro_volume(arquivo, alvo=ALVO_LUFS):
+    """Ganho fixo medido + limitador. Não 'respira' como o loudnorm de um passo.
+
+    Qualquer erro devolve '' e o vídeo sai com o som de antes."""
+    def cadeia(g):
+        return (f'volume={g:.2f}dB,aresample=192000,'
+                f'alimiter=limit={PICO_LIMITE}:level=disabled,aresample=48000')
+    try:
+        medido = medir_som(arquivo)
+        if not medido > -50:
+            return ''
+        ganho = alvo - medido
+        for _ in range(3):        # o limitador come um pouco do ganho: corrige
+            falta = alvo - medir_som(arquivo, cadeia(ganho))
+            if abs(falta) < 0.2:
+                break
+            ganho += falta
+        ganho = max(-12.0, min(12.0, ganho))
+        print(f'[volume] {medido:.1f} LUFS -> alvo {alvo:.0f} (ganho {ganho:+.1f} dB)')
+        return cadeia(ganho)
+    except Exception as erro:  # noqa: BLE001
+        print(f'[volume] não ajustado ({erro!r}); som original')
+        return ''
+
+
 def renderizar(out, pacote, qualidade='standard'):
     if not CLI.is_file():
         raise FileNotFoundError('Rode antes: npm ci --prefix video')
@@ -481,7 +518,8 @@ def renderizar(out, pacote, qualidade='standard'):
     conferir(tmp, pacote['dur'])
     # Entrega igual à do pipeline aprovado: H.264 Main 4.0, 30 fps, AAC 48 kHz.
     final = out.with_name(out.stem + '.final.mp4')
-    run(['ffmpeg', '-y', '-v', 'error', '-i', tmp,
+    volume = filtro_volume(tmp)
+    run(['ffmpeg', '-y', '-v', 'error', '-i', tmp, *(['-af', volume] if volume else []),
          '-c:v', 'libx264', '-profile:v', 'main', '-level', '4.0', '-preset', 'medium',
          '-crf', '20', '-pix_fmt', 'yuv420p', '-r', '30',
          '-c:a', 'aac', '-b:a', '160k', '-ar', '48000', '-movflags', '+faststart', final])
